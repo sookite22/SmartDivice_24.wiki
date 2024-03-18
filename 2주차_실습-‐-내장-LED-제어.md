@@ -23,7 +23,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 # 실습 - 내장 LED 제어
 ## ESP32 연결
 #### 1단계
-- 아두이노 IDE 실행 후, 파일 > 기본 설정 > 추가적인 보드 매니저 URL 우측 버튼 클릭
+- 아두이노 IDE 실행 후, _파일 > 기본 설정 > 추가적인 보드 매니저 URL 우측 버튼 클릭_
 
 ![스크린샷 2024-03-18 161416](https://github.com/soomal22/SmartDivice_24/assets/162407612/060eeceb-9a5f-4ba2-ada5-1bf2e7004f3e)
 
