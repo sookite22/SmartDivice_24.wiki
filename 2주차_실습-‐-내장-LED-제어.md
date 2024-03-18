@@ -18,7 +18,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ![스크린샷 2024-03-18 155551](https://github.com/soomal22/SmartDivice_24/assets/162407612/474f30c9-4291-4026-9d86-c868e4bcd2ef)
 
-마찬가지로 자신의 PC에 맞게 다운로드합니다. 
+- 마찬가지로 자신의 PC에 맞게 다운로드합니다. 
 
 # 2. ESP32 연결
 ### 1단계
