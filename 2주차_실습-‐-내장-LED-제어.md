@@ -60,9 +60,9 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ### 4단계
 - 
-
+--------------------------------------
 ### 5단계
-
+--------------------------------------
 ### 6단계 
 - 점멸 확인
 
