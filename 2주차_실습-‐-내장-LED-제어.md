@@ -7,7 +7,8 @@
 
 # 아두이노 IDE 설치
 ### 1단계
-아두이노 링크 https://www.arduino.cc/en/software 에 접속하여 __Arduino__ __IDE__를 설치합니다. 
+- 아두이노 IDE 2.0 이상의 버전을 사용할 것입니다. 
+- 아두이노 링크 https://www.arduino.cc/en/software 에 접속하여 __Arduino__ __IDE__를 설치합니다. 
 
 ![스크린샷 2024-03-18 154448](https://github.com/soomal22/SmartDivice_24/assets/162407612/c1af52cb-df86-4b1f-acc2-c84dcaf4b7c8)
 
@@ -36,7 +37,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ![스크린샷 2024-03-18 162052](https://github.com/soomal22/SmartDivice_24/assets/162407612/056d74c8-5f07-4713-8456-433611c92d3e)
 
-- "esp32 by espressif systems" 검색하여 설치
+- 'esp32 by espressif systems'를 검색하여 설치
 
 ![스크린샷 2024-03-18 162356](https://github.com/soomal22/SmartDivice_24/assets/162407612/71fd5337-1451-48cc-8c7e-95e49a666232)
 
