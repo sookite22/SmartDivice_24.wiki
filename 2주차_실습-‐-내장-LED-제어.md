@@ -46,6 +46,12 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 # 3. 실습 - 내장 LED 점멸
 ### 1단계 
 - esp32를 PC와 연결한 후 확인
-![KakaoTalk_20240318_165100132](https://github.com/soomal22/SmartDivice_24/assets/162407612/2d604787-70dd-4477-89d0-16a4ae945bd9)
+
+![KakaoTalk_20240318_165100132](https://github.com/soomal22/SmartDivice_24/assets/162407612/f14eaf26-5945-4f8b-a6c0-c559ff71e812)
+
+### 2단계
+- _도구 > 포트 > 포트 연결 확인_
+
+
 
 # 4. 후기
