@@ -39,7 +39,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ![스크린샷 2024-03-18 162052](https://github.com/soomal22/SmartDivice_24/assets/162407612/056d74c8-5f07-4713-8456-433611c92d3e)
 
-- 'esp32 by espressif systems'를 검색하여 설치
+- **'esp32 by espressif systems'**를 검색하여 설치
 
 ![스크린샷 2024-03-18 162356](https://github.com/soomal22/SmartDivice_24/assets/162407612/71fd5337-1451-48cc-8c7e-95e49a666232)
 
