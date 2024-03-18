@@ -12,8 +12,8 @@
 
 ![스크린샷 2024-03-18 154448](https://github.com/soomal22/SmartDivice_24/assets/162407612/c1af52cb-df86-4b1f-acc2-c84dcaf4b7c8)
 
-자신의 PC에 맞는 파일을 다운로드하면 됩니다. 
-
+- 자신의 PC에 맞는 파일을 다운로드하면 됩니다. 
+------------------------------------------------
 ### 2단계
 https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers 링크에 접속하여 __CP210x__ __드라이버__를 다운로드합니다. 
 
@@ -31,7 +31,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 ![스크린샷 2024-03-18 161552](https://github.com/soomal22/SmartDivice_24/assets/162407612/925c5806-f701-44bd-9436-c38c155371b4)
 
 - https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json 를 입력한 후 확인 클릭
-
+----------------------------------------------------
 #### 2단계
 - _도구 > 보드 > 보드매니저 클릭_
 
