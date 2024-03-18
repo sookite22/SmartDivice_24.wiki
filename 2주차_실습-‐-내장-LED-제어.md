@@ -1,8 +1,7 @@
 # 목차
 * 아두이노 IDE 설치
-* 실습 - 내장 LED 제어
-  * ESP32 연결
-  * 내장 LED 점멸 실습
+* ESP32 연결
+* 내장 LED 점멸 실습
 * 후기
 
 # 아두이노 IDE 설치
@@ -21,9 +20,8 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 마찬가지로 자신의 PC에 맞게 다운로드합니다. 
 
-# 실습 - 내장 LED 제어
-## ESP32 연결
-#### 1단계
+# ESP32 연결
+### 1단계
 - 아두이노 IDE 실행 후, _파일 > 기본 설정 > 추가적인 보드 매니저 URL 우측 버튼 클릭_
 
 ![스크린샷 2024-03-18 161416](https://github.com/soomal22/SmartDivice_24/assets/162407612/060eeceb-9a5f-4ba2-ada5-1bf2e7004f3e)
@@ -32,7 +30,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 - https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json 를 입력한 후 확인 클릭
 ----------------------------------------------------
-#### 2단계
+### 2단계
 - _도구 > 보드 > 보드매니저 클릭_
 
 ![스크린샷 2024-03-18 162052](https://github.com/soomal22/SmartDivice_24/assets/162407612/056d74c8-5f07-4713-8456-433611c92d3e)
@@ -41,6 +39,6 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ![스크린샷 2024-03-18 162356](https://github.com/soomal22/SmartDivice_24/assets/162407612/71fd5337-1451-48cc-8c7e-95e49a666232)
 
-## 내장 LED 점멸 실습
+# 실습 - 내장 LED 점멸
 
 # 후기
