@@ -4,7 +4,7 @@
 * 내장 LED 점멸 실습
 * 후기
 
-# 아두이노 IDE 설치
+# 1. 아두이노 IDE 설치
 ### 1단계
 - 아두이노 IDE 2.0 이상의 버전을 사용할 것입니다. 
 - 아두이노 링크 https://www.arduino.cc/en/software 에 접속하여 __Arduino__ __IDE__를 설치합니다. 
@@ -20,7 +20,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 마찬가지로 자신의 PC에 맞게 다운로드합니다. 
 
-# ESP32 연결
+# 2. ESP32 연결
 ### 1단계
 - 아두이노 IDE 실행 후, _파일 > 기본 설정 > 추가적인 보드 매니저 URL 우측 버튼 클릭_
 
@@ -39,6 +39,6 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ![스크린샷 2024-03-18 162356](https://github.com/soomal22/SmartDivice_24/assets/162407612/71fd5337-1451-48cc-8c7e-95e49a666232)
 
-# 실습 - 내장 LED 점멸
+# 3. 실습 - 내장 LED 점멸
 
-# 후기
+# 4. 후기
