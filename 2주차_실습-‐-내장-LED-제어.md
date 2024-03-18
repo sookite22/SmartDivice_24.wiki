@@ -29,7 +29,16 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ![스크린샷 2024-03-18 161552](https://github.com/soomal22/SmartDivice_24/assets/162407612/925c5806-f701-44bd-9436-c38c155371b4)
 
-https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json 를 입력한 후 확인 클릭
+- https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json 를 입력한 후 확인 클릭
+
+#### 2단계
+- _도구 > 보드 > 보드매니저 클릭_
+
+![스크린샷 2024-03-18 162052](https://github.com/soomal22/SmartDivice_24/assets/162407612/056d74c8-5f07-4713-8456-433611c92d3e)
+
+- "esp32 by espressif systems" 검색하여 설치
+
+![스크린샷 2024-03-18 162356](https://github.com/soomal22/SmartDivice_24/assets/162407612/71fd5337-1451-48cc-8c7e-95e49a666232)
 
 ## 내장 LED 점멸 실습
 
