@@ -4,7 +4,7 @@
   * ESP32 설정
   * esp32 설치
 * 내장 LED 점멸 실습
-  * 예제 코드
+  * 예제 코드 입력
   * 오류 해결 과정
 * 후기
 
@@ -48,10 +48,22 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 - esp32를 PC와 연결한 후 확인
 
 ![KakaoTalk_20240318_165100132](https://github.com/soomal22/SmartDivice_24/assets/162407612/f14eaf26-5945-4f8b-a6c0-c559ff71e812)
-
+----------------------------------------
 ### 2단계
 - _도구 > 포트 > 포트 연결 확인_
+----------------------------------------
+### 3단계 
+- 예제 코드 입력
+- _파일 > 예제 > 01. Basics > Blink_
 
+![스크린샷 2024-03-18 170025](https://github.com/soomal22/SmartDivice_24/assets/162407612/5b2b11cf-f132-4f45-a478-e84290e74256)
 
+### 4단계
+- 
+
+### 5단계
+
+### 6단계 
+- 점멸 확인
 
 # 4. 후기
