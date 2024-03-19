@@ -78,7 +78,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 - 보드를 선택한다. 
 
 ![스크린샷 2024-03-19 192502](https://github.com/sookite22/SmartDivice_24/assets/162407612/a379d25c-9345-4268-817c-27cb7f2b1ffb)
-
+--------------------------------------
 ### 5단계
 - -> 버튼을 클릭하여 실행한다. 
 
