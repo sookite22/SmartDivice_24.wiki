@@ -62,8 +62,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ![스크린샷 2024-03-19 190316](https://github.com/sookite22/SmartDivice_24/assets/162407612/6bbfac49-d8e3-4b43-bc46-1940c5c26785)
 
-- 무엇이 어떤 포트인지 확인되었다. 
-
+- 무엇이 어떤 포트인지 알 수 있다. 
 ----------------------------------------
 ### 3단계 
 - 예제 코드 입력
@@ -89,12 +88,15 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 - LED_BUILIN 정의가 안되어있어 오류가 발생하였다. 
 ![스크린샷 2024-03-19 185855](https://github.com/sookite22/SmartDivice_24/assets/162407612/1fd9cd59-3ba5-4307-8476-ac8dcff39d80)
  
-- 방법은 생각보다 간단했다. 수동으로 다시 정의를 해주면 해결되었다. 
+- 방법은 생각보다 간단했다. 수동으로 다시 정의를 해주면 해결다. 
 
 ![스크린샷 2024-03-19 190813](https://github.com/sookite22/SmartDivice_24/assets/162407612/3b5400b9-14a7-49ce-8bdc-b23f42d51385)
 > int LED_BUILTIN = 2;
 
 ### 결과
 
+https://github.com/sookite22/SmartDivice_24/assets/162407612/75efb795-e470-44dc-b460-9bcd11557741
+
+- 파란색 LED가 깜빡이는 것을 확인할 수 있다. 
 
 # 4. 후기
