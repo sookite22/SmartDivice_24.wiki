@@ -18,7 +18,7 @@
 자신의 PC에 맞는 파일을 다운로드하면 됩니다. 
 
 ![스크린샷 2024-03-19 182829](https://github.com/sookite22/SmartDivice_24/assets/162407612/b3a5ac67-5a94-43dd-b7c1-d7539e11d225)
-'JUST DOWNLOAD'만 클릭하면 된다. 
+- 'JUST DOWNLOAD'만 클릭하면 된다. 
 ------------------------------------------------
 ### 2단계
 https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers 링크에 접속하여 __CP210x 드라이버__ 를 다운로드합니다. 
