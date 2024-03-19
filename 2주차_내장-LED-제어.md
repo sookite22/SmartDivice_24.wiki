@@ -62,6 +62,8 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ![스크린샷 2024-03-19 190316](https://github.com/sookite22/SmartDivice_24/assets/162407612/6bbfac49-d8e3-4b43-bc46-1940c5c26785)
 
+- 무엇이 어떤 포트인지 확인되었다. 
+
 ----------------------------------------
 ### 3단계 
 - 예제 코드 입력
@@ -71,7 +73,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ![스크린샷 2024-03-19 184919](https://github.com/sookite22/SmartDivice_24/assets/162407612/75362967-b5f7-453e-865b-86f85b722ede)
 
-- 그러면 예제 코드가 자동으로 입력된다. 
+- 예제 코드가 자동으로 입력된다. 
 --------------------------------------
 ### 4단계
 - -> 버튼을 클릭하여 실행한다. 
@@ -84,9 +86,15 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ## 오류 해결 과정
 * 문제: 
-
+- LED_BUILIN 정의가 안되어있어 오류가 발생했다. 
 ![스크린샷 2024-03-19 185855](https://github.com/sookite22/SmartDivice_24/assets/162407612/1fd9cd59-3ba5-4307-8476-ac8dcff39d80)
+ 
+- 방법은 생각보다 간단했다. 수동으로 다시 정의를 해주면 해결되었다. 
 
-포트가 확인되었다. 
+![스크린샷 2024-03-19 190813](https://github.com/sookite22/SmartDivice_24/assets/162407612/3b5400b9-14a7-49ce-8bdc-b23f42d51385)
+> int LED_BUILTIN = 2;
+
+### 결과
+
 
 # 4. 후기
