@@ -10,22 +10,22 @@
 
 # 1. 아두이노 IDE 설치
 ### 1단계
-- 아두이노 IDE 2.0 이상의 버전을 사용할 것입니다. 
-- 아두이노 링크 https://www.arduino.cc/en/software 에 접속하여 __Arduino IDE__ 를 설치합니다. 
+- 아두이노 IDE 2.0 이상의 버전을 사용할 것이다. 
+- 아두이노 링크 https://www.arduino.cc/en/software 에 접속하여 __Arduino IDE__ 를 설치한다. 
 
 ![스크린샷 2024-03-18 154448](https://github.com/soomal22/SmartDivice_24/assets/162407612/c1af52cb-df86-4b1f-acc2-c84dcaf4b7c8)
 
-자신의 PC에 맞는 파일을 다운로드하면 됩니다. 
+자신의 PC에 맞는 파일을 다운로드하면 된다. 
 
 ![스크린샷 2024-03-19 182829](https://github.com/sookite22/SmartDivice_24/assets/162407612/b3a5ac67-5a94-43dd-b7c1-d7539e11d225)
 - 'JUST DOWNLOAD'만 클릭하면 된다. 
 ------------------------------------------------
 ### 2단계
-https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers 링크에 접속하여 __CP210x 드라이버__ 를 다운로드합니다. 
+https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers 링크에 접속하여 __CP210x 드라이버__ 를 다운로드한다. 
 
 ![스크린샷 2024-03-18 155551](https://github.com/soomal22/SmartDivice_24/assets/162407612/474f30c9-4291-4026-9d86-c868e4bcd2ef)
 
-- 마찬가지로 자신의 PC에 맞게 다운로드합니다. 
+- 마찬가지로 자신의 PC에 맞게 다운로드한다. 
 
 # 2. ESP32 연결
 ### 1단계
@@ -42,14 +42,14 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ![스크린샷 2024-03-18 162052](https://github.com/soomal22/SmartDivice_24/assets/162407612/056d74c8-5f07-4713-8456-433611c92d3e)
 
-- '**esp32 by espressif systems**'를 검색하여 설치
+- '**esp32 by espressif systems**'를 검색하여 설치한다. 
 
 ![스크린샷 2024-03-18 162356](https://github.com/soomal22/SmartDivice_24/assets/162407612/71fd5337-1451-48cc-8c7e-95e49a666232)
 
 # 3. 실습 - 내장 LED 점멸
 ## 예제 코드 입력
 ### 1단계 
-- esp32를 PC와 연결한 후 확인
+- esp32를 PC와 연결한 후 확인한다. 
 
 ![KakaoTalk_20240318_165100132](https://github.com/soomal22/SmartDivice_24/assets/162407612/f14eaf26-5945-4f8b-a6c0-c559ff71e812)
 ----------------------------------------
