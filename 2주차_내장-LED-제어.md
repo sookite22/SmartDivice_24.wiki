@@ -35,7 +35,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ![스크린샷 2024-03-18 161552](https://github.com/soomal22/SmartDivice_24/assets/162407612/925c5806-f701-44bd-9436-c38c155371b4)
 
-- https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json 를 입력한 후 확인 클릭
+- https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json 를 입력한 후 확인 버튼을 클릭한다. 
 ----------------------------------------------------
 ### 2단계
 - _도구 > 보드 > 보드매니저 클릭_
@@ -86,7 +86,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ## 오류 해결 과정
 * 문제: 
-- LED_BUILIN 정의가 안되어있어 오류가 발생했다. 
+- LED_BUILIN 정의가 안되어있어 오류가 발생하였다. 
 ![스크린샷 2024-03-19 185855](https://github.com/sookite22/SmartDivice_24/assets/162407612/1fd9cd59-3ba5-4307-8476-ac8dcff39d80)
  
 - 방법은 생각보다 간단했다. 수동으로 다시 정의를 해주면 해결되었다. 
