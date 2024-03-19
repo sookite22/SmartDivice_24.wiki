@@ -70,6 +70,8 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 ## 오류 해결 과정
 
 * 장치 관리자에서 포트를 확인한다. 
-![스크린샷 2024-03-19 151115](https://github.com/sookite22/SmartDivice_24/assets/162407612/f9ed9509-f07a-4a6d-a657-f6cf49ff8312)
+![스크린샷 2024-03-19 151115-1](https://github.com/sookite22/SmartDivice_24/assets/162407612/ebf0b229-6fde-4806-9f7b-7092d007b90a)
+
+포트가 확인되었다. 
 
 # 4. 후기
