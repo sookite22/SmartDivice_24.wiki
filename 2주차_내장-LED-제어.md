@@ -66,7 +66,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 ![스크린샷 2024-03-18 170025](https://github.com/soomal22/SmartDivice_24/assets/162407612/5b2b11cf-f132-4f45-a478-e84290e74256)
 
 ![스크린샷 2024-03-19 184919](https://github.com/sookite22/SmartDivice_24/assets/162407612/75362967-b5f7-453e-865b-86f85b722ede)
-
+--------------------------------------
 ### 4단계
 - -> 버튼을 클릭하여 실행한다. 
 --------------------------------------
