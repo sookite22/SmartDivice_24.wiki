@@ -79,9 +79,9 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 - 점멸 확인
 
 ## 오류 해결 과정
+* 문제: 
 
-* 장치 관리자에서 포트를 확인한다. 
-![스크린샷 2024-03-19 151115-1](https://github.com/sookite22/SmartDivice_24/assets/162407612/ebf0b229-6fde-4806-9f7b-7092d007b90a)
+![스크린샷 2024-03-19 185855](https://github.com/sookite22/SmartDivice_24/assets/162407612/1fd9cd59-3ba5-4307-8476-ac8dcff39d80)
 
 포트가 확인되었다. 
 
