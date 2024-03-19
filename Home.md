@@ -1,4 +1,4 @@
-2024-스마트디바이스연습-아두이노 실습 보고서입니다. 
+2024 스마트디바이스연습 실습 보고서입니다. 
 
 # Midterm
 * [1주차_스마트 디바이스 개요](https://github.com/soomal22/SmartDivice_24/wiki/1%EC%A3%BC%EC%B0%A8_%EC%8A%A4%EB%A7%88%ED%8A%B8-%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4-%EA%B0%9C%EC%9A%94)
