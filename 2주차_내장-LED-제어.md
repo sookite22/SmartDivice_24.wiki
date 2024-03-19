@@ -58,6 +58,10 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ![스크린샷 2024-03-19 184819](https://github.com/sookite22/SmartDivice_24/assets/162407612/af908625-a18a-4b0c-b327-cdae3121c0b7)
 
+- 포트가 여러 개 확인될 경우 확실하게 선택하기 위하여 _장치 관리자_ 에서 포트를 확인한다.
+
+![스크린샷 2024-03-19 190316](https://github.com/sookite22/SmartDivice_24/assets/162407612/6bbfac49-d8e3-4b43-bc46-1940c5c26785)
+
 ----------------------------------------
 ### 3단계 
 - 예제 코드 입력
