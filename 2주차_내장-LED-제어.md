@@ -75,12 +75,17 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 - 예제 코드가 자동으로 입력된다. 
 --------------------------------------
 ### 4단계
+- 보드를 선택한다. 
+
+![스크린샷 2024-03-19 192502](https://github.com/sookite22/SmartDivice_24/assets/162407612/a379d25c-9345-4268-817c-27cb7f2b1ffb)
+
+### 5단계
 - -> 버튼을 클릭하여 실행한다. 
 
 ![스크린샷 2024-03-19 185602](https://github.com/sookite22/SmartDivice_24/assets/162407612/23fa0f9d-ce74-468d-98d8-f6f1b632be6f)
 
 --------------------------------------
-### 5단계
+### 6단계
 - 점멸 확인
 
 ## 오류 해결 과정
