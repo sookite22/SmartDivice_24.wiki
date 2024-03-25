@@ -9,7 +9,8 @@
   * 버튼 모듈로 ON/OFF 조작
   * 가변저항 모듈로 밝기 제어
     * map 함수
-    * 해상도 이해 설명 붙이기(가변저항), 옴의 법칙도 붙이기
+    * 가변저항 - 해상도
+    * 옴의 법칙
 * 후기
 
 # 1. ESP32 실습 키트
@@ -32,7 +33,7 @@
 
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/2d0da442-d629-47fa-83d6-2ad8bd7fdfb5
-
+--------------------------------------
 ## 2) 밝기 변화
 ### 보드 연결
 ![스크린샷 2024-03-25 181705](https://github.com/sookite22/SmartDivice_24/assets/162407612/755de3fa-a53a-4400-932d-a4e06d1b9aca)
@@ -42,7 +43,7 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/2d0da442-d629-47fa-
 
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/04556d7b-001e-49b3-84ed-ed9aae435fac
-
+--------------------------------------
 ## 3) 버튼 모듈로 ON/OFF 조작
 ### 보드 연결
 ![스크린샷 2024-03-25 181832](https://github.com/sookite22/SmartDivice_24/assets/162407612/2abd9121-e0aa-4107-aa0d-a33d699381ab)
@@ -52,7 +53,7 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/04556d7b-001e-49b3-
 
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/93066a70-d2a9-4973-8e83-1f4b5a7e9109
-
+--------------------------------------
 ## 4) 가변저항 모듈로 밝기 제어
 ### 보드 연결
 ![스크린샷 2024-03-25 182137](https://github.com/sookite22/SmartDivice_24/assets/162407612/ba2d4acd-e7d2-41ed-b48e-2cd9d23e0752)
