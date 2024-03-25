@@ -39,7 +39,7 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/2d0da442-d629-47fa-
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/04556d7b-001e-49b3-84ed-ed9aae435fac
 
-## 3) 버튼 모듈로 켜고 끄기
+## 3) 버튼 모듈로 ON/OFF 조작
 ### 보드 연결
 
 ### 코드 입력
