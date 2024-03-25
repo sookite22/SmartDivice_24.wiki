@@ -23,27 +23,28 @@
 
 # 실습 - 외부 LED 제어
 ## 1) 점멸
+### 코드
+
 
 ### 결과
-
 https://github.com/sookite22/SmartDivice_24/assets/162407612/2d0da442-d629-47fa-83d6-2ad8bd7fdfb5
 
-## 2) 밝기 변
+## 2) 밝기 변화
+### 코드
 
 ### 결과
-
 https://github.com/sookite22/SmartDivice_24/assets/162407612/04556d7b-001e-49b3-84ed-ed9aae435fac
 
 ## 3) 버튼 모듈로 켜고 끄기
+### 코드
 
 ### 결과
-
 https://github.com/sookite22/SmartDivice_24/assets/162407612/93066a70-d2a9-4973-8e83-1f4b5a7e9109
 
 ## 4) 가변저항 모듈로 밝기 제어
+### 코드
 
 ### 결과
-
 https://github.com/sookite22/SmartDivice_24/assets/162407612/8787f405-e32d-41ad-a4c9-542d3ef909cb
 
 # 후기
