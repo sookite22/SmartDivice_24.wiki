@@ -71,6 +71,10 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/93066a70-d2a9-4973-
 https://github.com/sookite22/SmartDivice_24/assets/162407612/8787f405-e32d-41ad-a4c9-542d3ef909cb
 
 ## 4-1) map 함수란?
+> map 함수는 주어진 범위에서의 값을 다른 범위로 변환하는 데 사용된다. 
+> > map(변환하려는 값, 현재 값의 최소 범위, 현재 값의 최대 범위, 목표 값의 최소 범위, 목표 값의 최대 범위);
+
+* analogWrite(ledPin, map(potValue, 0, 4095, 0, 255))는 potValue 값을 0부터 4095까지의 범위에서 0부터 255까지의 범위로 변환하여 LED 밝기를 조절한다. 
 
 ## 4-2) 가변저항 - 해상도의 이해
 
