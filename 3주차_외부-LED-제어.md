@@ -70,4 +70,11 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/93066a70-d2a9-4973-
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/8787f405-e32d-41ad-a4c9-542d3ef909cb
 
+## 4-1) map 함수란?
+
+## 4-2) 해상도의 이해
+
+## 4-3) 옴의 법칙
+
+
 # 후기
