@@ -33,6 +33,7 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/2d0da442-d629-47fa-
 
 ## 2) 밝기 변화
 ### 보드 연결
+![스크린샷 2024-03-25 181832](https://github.com/sookite22/SmartDivice_24/assets/162407612/2abd9121-e0aa-4107-aa0d-a33d699381ab)
 
 ### 코드 입력
 ![스크린샷 2024-03-25 175922](https://github.com/sookite22/SmartDivice_24/assets/162407612/8dc0f4a3-4dff-44d4-9636-a2dd8be47e2d)
