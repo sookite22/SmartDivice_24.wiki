@@ -43,6 +43,7 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/04556d7b-001e-49b3-
 ### 보드 연결
 
 ### 코드 입력
+![스크린샷 2024-03-25 180550](https://github.com/sookite22/SmartDivice_24/assets/162407612/824ab430-97ea-4310-8dd1-a8ed83b2e748)
 
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/93066a70-d2a9-4973-8e83-1f4b5a7e9109
@@ -51,6 +52,7 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/93066a70-d2a9-4973-
 ### 보드 연결
 
 ### 코드 입력
+![스크린샷 2024-03-25 181137](https://github.com/sookite22/SmartDivice_24/assets/162407612/ec377753-0c50-4ad6-9877-1c526183d8f0)
 
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/8787f405-e32d-41ad-a4c9-542d3ef909cb
