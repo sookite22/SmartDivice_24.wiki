@@ -23,6 +23,7 @@
 # 실습 - 외부 LED 제어
 ## 1) 점멸
 ### 보드 연결
+![스크린샷 2024-03-25 181705](https://github.com/sookite22/SmartDivice_24/assets/162407612/755de3fa-a53a-4400-932d-a4e06d1b9aca)
 
 ### 코드 입력
 ![스크린샷 2024-03-25 175824](https://github.com/sookite22/SmartDivice_24/assets/162407612/5e910b90-f8e6-43d3-b746-cf2769521ff3)
