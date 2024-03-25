@@ -10,7 +10,6 @@
   * 가변저항 모듈로 밝기 제어
 * 후기
 
-
 # 1. ESP32 실습 키트
 ## 1.1. 구성품
 > ESP32, ESP32 확장 실드, 점퍼 케이블, LED(단색, RGB) 모듈, 버튼 모듈, 가변 저항 모듈, 온습도 센서 모듈, OLED, 빛 센서 모듈, 엑티브 부저 모듈, 초음파 센서, 토양 습도 센서 모듈, USB 5핀 케이블. 
@@ -25,7 +24,7 @@
 ## 1) 점멸
 ### 보드 연결
 
-### 코드
+### 코드 입력
 
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/2d0da442-d629-47fa-83d6-2ad8bd7fdfb5
@@ -33,7 +32,7 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/2d0da442-d629-47fa-
 ## 2) 밝기 변화
 ### 보드 연결
 
-### 코드
+### 코드 입력
 
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/04556d7b-001e-49b3-84ed-ed9aae435fac
@@ -41,7 +40,7 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/04556d7b-001e-49b3-
 ## 3) 버튼 모듈로 켜고 끄기
 ### 보드 연결
 
-### 코드
+### 코드 입력
 
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/93066a70-d2a9-4973-8e83-1f4b5a7e9109
@@ -49,7 +48,7 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/93066a70-d2a9-4973-
 ## 4) 가변저항 모듈로 밝기 제어
 ### 보드 연결
 
-### 코드
+### 코드 입력
 
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/8787f405-e32d-41ad-a4c9-542d3ef909cb
