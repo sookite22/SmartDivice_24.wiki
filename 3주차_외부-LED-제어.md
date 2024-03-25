@@ -73,7 +73,7 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/8787f405-e32d-41ad-
 ## 4-1) map 함수란?
 > map 함수는 주어진 범위에서의 값을 다른 범위로 변환하는 데 사용된다. 
 > > map(변환하려는 값, 현재 값의 최소 범위, 현재 값의 최대 범위, 목표 값의 최소 범위, 목표 값의 최대 범위);
-
+* 위 코드에서 analogRead(potPin)은 가변 저항 모듈에서 읽은 값을 반환한다. 
 * analogWrite(ledPin, map(potValue, 0, 4095, 0, 255))는 potValue 값을 0부터 4095까지의 범위에서 0부터 255까지의 범위로 변환하여 LED 밝기를 조절한다. 
 
 ## 4-2) 가변저항 - 해상도의 이해
