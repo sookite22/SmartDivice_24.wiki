@@ -8,6 +8,8 @@
   * 밝기 변화
   * 버튼 모듈로 ON/OFF 조작
   * 가변저항 모듈로 밝기 제어
+    * map 함수
+    * 해상도 이해 설명 붙이기(가변저항), 옴의 법칙도 붙이기
 * 후기
 
 # 1. ESP32 실습 키트
@@ -57,6 +59,9 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/93066a70-d2a9-4973-
 
 ### 코드 입력
 ![스크린샷 2024-03-25 181137](https://github.com/sookite22/SmartDivice_24/assets/162407612/ec377753-0c50-4ad6-9877-1c526183d8f0)
+
+*아날로그 입력은 0~4095 값을 리턴한다. 
+-> potPin 변수는 0~4095 값을 가지게 된다. 
 
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/8787f405-e32d-41ad-a4c9-542d3ef909cb
