@@ -79,6 +79,17 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/8787f405-e32d-41ad-
 ## 4-2) 가변저항 - 해상도의 이해
 
 ## 4-3) 옴의 법칙
+> 옴의 법칙은 전기 회로에서 전압, 전류 및 저항 간의 관계를 설명하는 기본 법칙 중 하나이다. 
+> > _V = I * R_
 
+![image](https://github.com/sookite22/SmartDivice_24/assets/162407612/ff4c6895-196d-4b20-a24e-4854047ec30d)
+
+* 전압(Voltage)은 전기 회로에서 전력을 나타낸다. 단위 - 볼트(V)
+* 전류(Current)는 전기 회로를 통해 흐르는 전자의 흐름을 나타낸다. 단위 - 암페어(Ampere, A)
+* 저항(Resistance)은 전기 회로에서 전류의 흐름을 제한하는 속성을 나타낸다. 단위 - 옴(Ohm, Ω)
+
+![image](https://github.com/sookite22/SmartDivice_24/assets/162407612/82f1acee-2e40-4df0-9ed2-fd14d7f22057)
+
+* 이 법칙은 전기 회로의 각 구성 요소의 상호 작용을 설명한다. 즉, 전압은 전류와 저항의 곱으로 정의된다. 따라서 전압은 전류와 저항에 의해 결정된다. 예를 들어, 저항이 크면 전류가 작아지고, 전압도 작아진다. 
 
 # 후기
