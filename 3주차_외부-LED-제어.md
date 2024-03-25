@@ -33,7 +33,7 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/2d0da442-d629-47fa-
 
 ## 2) 밝기 변화
 ### 보드 연결
-![스크린샷 2024-03-25 181832](https://github.com/sookite22/SmartDivice_24/assets/162407612/2abd9121-e0aa-4107-aa0d-a33d699381ab)
+![스크린샷 2024-03-25 181705](https://github.com/sookite22/SmartDivice_24/assets/162407612/755de3fa-a53a-4400-932d-a4e06d1b9aca)
 
 ### 코드 입력
 ![스크린샷 2024-03-25 175922](https://github.com/sookite22/SmartDivice_24/assets/162407612/8dc0f4a3-4dff-44d4-9636-a2dd8be47e2d)
@@ -43,6 +43,7 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/04556d7b-001e-49b3-
 
 ## 3) 버튼 모듈로 ON/OFF 조작
 ### 보드 연결
+![스크린샷 2024-03-25 181832](https://github.com/sookite22/SmartDivice_24/assets/162407612/2abd9121-e0aa-4107-aa0d-a33d699381ab)
 
 ### 코드 입력
 ![스크린샷 2024-03-25 180550](https://github.com/sookite22/SmartDivice_24/assets/162407612/824ab430-97ea-4310-8dd1-a8ed83b2e748)
@@ -52,6 +53,7 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/93066a70-d2a9-4973-
 
 ## 4) 가변저항 모듈로 밝기 제어
 ### 보드 연결
+![스크린샷 2024-03-25 182137](https://github.com/sookite22/SmartDivice_24/assets/162407612/ba2d4acd-e7d2-41ed-b48e-2cd9d23e0752)
 
 ### 코드 입력
 ![스크린샷 2024-03-25 181137](https://github.com/sookite22/SmartDivice_24/assets/162407612/ec377753-0c50-4ad6-9877-1c526183d8f0)
