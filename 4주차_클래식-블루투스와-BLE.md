@@ -23,7 +23,7 @@
 ## 2.1. 클래식 블루투스 방식
 ### 2.1.1. 블루투스 클래식 방식으로 스마트폰과 통신
 #### 코드 작성
-![스크린샷 2024-03-27 161013](https://github.com/sookite22/SmartDivice_24/assets/162407612/737d7eed-8835-4a8f-8618-e659066cfb5c)
+![스크린샷 2024-03-27 161308](https://github.com/sookite22/SmartDivice_24/assets/162407612/fc505255-153f-45da-b53d-02253584e2b5)
 
 ####
 
@@ -32,6 +32,9 @@
 ### 2.2.1. RGB 모듈 제어
 #### 보드 연결
 ![스크린샷 2024-03-27 160032](https://github.com/sookite22/SmartDivice_24/assets/162407612/2e539527-576c-44c3-885c-26f218bf3f35)
+
+#### 코드 작성
+![스크린샷 2024-03-27 161013](https://github.com/sookite22/SmartDivice_24/assets/162407612/737d7eed-8835-4a8f-8618-e659066cfb5c)
 
 ### 2.2.2. BLE 통신으로 RGB 제어
 
