@@ -2,7 +2,7 @@
 * 블루투스
   * 블루투스란?
   * 클래식 블루투스(Bluetooth)
-  * BLE(Bluetooth L
+  * BLE(Bluetooth Low Energy)
 * 실습
   * 클래식 블루투스 방식
     * 블루투스 클래식 방식으로 스마트폰과 통신
