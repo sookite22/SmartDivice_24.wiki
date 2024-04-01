@@ -100,5 +100,9 @@
 ![KakaoTalk_20240402_003801903_05](https://github.com/sookite22/SmartDivice_24/assets/162407612/f921fa7e-91a7-4db9-8dcc-fd8d53a23d86)
 ![KakaoTalk_20240402_003801903_04](https://github.com/sookite22/SmartDivice_24/assets/162407612/f630d681-b997-4f0e-8e2b-c197a8a1d154)
 
+#### 결과 확인
+![KakaoTalk_20240402_005738052](https://github.com/sookite22/SmartDivice_24/assets/162407612/c19a9acf-ad09-437f-8ad5-1a09218af16b)
+* 빨간색 불빛을 확인할 수 있다. 
+
 # 후기
 블루투스는 헤드셋에서 시작된 기술이기도 하다. 
