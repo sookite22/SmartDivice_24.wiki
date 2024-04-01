@@ -27,6 +27,8 @@
 ## 2.1. 클래식 블루투스 방식
 ### 2.1.1. 블루투스 클래식 방식으로 스마트폰과 통신
 #### 코드 작성
+![스크린샷 2024-04-01 230030](https://github.com/sookite22/SmartDivice_24/assets/162407612/178d71a2-a837-487b-bd6d-b643f8eee56b)
+
 ![스크린샷 2024-03-27 161308](https://github.com/sookite22/SmartDivice_24/assets/162407612/fc505255-153f-45da-b53d-02253584e2b5)
 
 #### 결과 확인
