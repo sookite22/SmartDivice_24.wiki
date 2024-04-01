@@ -35,7 +35,7 @@
 ----------------------------------------------------------------
 #### 스마트폰과 연결
 ##### 1단계
-* __Serial Bluetooth Terminal 앱을 설치한다. 
+* __Serial Bluetooth Terminal__ 앱을 설치한다. 
 
 ![KakaoTalk_20240401_231408886_02](https://github.com/sookite22/SmartDivice_24/assets/162407612/4327f254-2d2b-430c-bbe1-a0dc73302b5c)
 ##### 2단계 
@@ -91,7 +91,7 @@
 ![스크린샷 2024-04-02 003124](https://github.com/sookite22/SmartDivice_24/assets/162407612/8af63e39-e2e9-487b-b08c-1b0266588a21)
 
 #### 스마트폰과 연결
-* nRF Connect for Mobile 앱을 설치한다. 
+* __nRF Connect for Mobile__ 앱을 설치한다. 
 ![KakaoTalk_20240401_234601061](https://github.com/sookite22/SmartDivice_24/assets/162407612/97ce3edc-bed8-4e25-9a1f-4984705889e0)
 
 * 앱에서 RGB LED Control을 연결한다. 
