@@ -40,10 +40,10 @@
 
 #### 코드 작성
 ![스크린샷 2024-03-27 161013](https://github.com/sookite22/SmartDivice_24/assets/162407612/737d7eed-8835-4a8f-8618-e659066cfb5c)
-> Red LED
->> Green LED
->>> Blue LED
->>>> White LED
+> Red LED - analogWrite(RED_PIN, 0); 으로 설정
+>> Green LED - analogWrite(GREEN_PIN, 0); 으로 설정
+>>> Blue LED - analogWrite(BLUE_PIN, 0); 으로 설정
+>>>> White LED - 모든 핀을 0으로 설정
 
 #### 결과 확인
 ![KakaoTalk_20240401_164442950](https://github.com/sookite22/SmartDivice_24/assets/162407612/ad4aaedf-c6ef-4773-b5ef-86a5192868e7)
