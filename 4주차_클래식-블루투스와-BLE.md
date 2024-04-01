@@ -28,12 +28,36 @@
 ### 2.1.1. 블루투스 클래식 방식으로 스마트폰과 통신
 #### 코드 작성
 * _File > Examples > BluetoothSerial > SerialToSerialBT_
+
 ![스크린샷 2024-04-01 230030](https://github.com/sookite22/SmartDivice_24/assets/162407612/178d71a2-a837-487b-bd6d-b643f8eee56b)
 
 ![스크린샷 2024-03-27 161308](https://github.com/sookite22/SmartDivice_24/assets/162407612/fc505255-153f-45da-b53d-02253584e2b5)
+----------------------------------------------------------------
+#### 스마트폰과 연결
+##### 1단계
+* __Serial Bluetooth Terminal 앱을 설치한다. 
 
+![KakaoTalk_20240401_231408886_02](https://github.com/sookite22/SmartDivice_24/assets/162407612/4327f254-2d2b-430c-bbe1-a0dc73302b5c)
+##### 2단계 
+* 자신이 설정한 이름의 디바이스를 블루투스로 연결한다. 
+![KakaoTalk_20240401_230803395](https://github.com/sookite22/SmartDivice_24/assets/162407612/7f0088a8-8819-4e13-927a-65d58c91d6a9)
+
+##### 3단계 
+* 설치한 앱에서 찾아 연결한다. 
+![KakaoTalk_20240401_231408886](https://github.com/sookite22/SmartDivice_24/assets/162407612/d38edf56-06cc-4cfc-a2ff-1f88fe9b0d7a)
+
+##### 4단계
+* 클릭 후 메세지를 입력하여 통신한다. 
+![KakaoTalk_20240401_231408886_01](https://github.com/sookite22/SmartDivice_24/assets/162407612/79fa2b46-4e7d-4958-a7ef-fe4859f2759c)
+------------------------------------------------------------------
 #### 결과 확인
+* Tools > Serial Monitor
 
+![스크린샷 2024-04-01 230433](https://github.com/sookite22/SmartDivice_24/assets/162407612/6bfcbd1b-008f-4944-bc43-2a9c8ecdc290)
+* 시리얼 모니터를 통해 통신 결과를 확인할 수 있다. 
+
+![스크린샷 2024-04-01 231125](https://github.com/sookite22/SmartDivice_24/assets/162407612/b642b4cd-2218-41a0-93b0-b487adc8b14b)
+* 그러나 시리얼 모니터에 출력값이 깨지는 오류가 나타났다. 
 
 ----------------------------------------------------------
 ## 2.2. BLE 방식
