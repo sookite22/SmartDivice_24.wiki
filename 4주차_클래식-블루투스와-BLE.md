@@ -90,6 +90,10 @@
 * UUID(Universally Unique Identifier): 고유한 식별자를 나타낸다. https://www.uuidgenerator.net/ 에서 새로운 UUID를 생성하여 사용한다. 
 ![스크린샷 2024-04-02 003124](https://github.com/sookite22/SmartDivice_24/assets/162407612/8af63e39-e2e9-487b-b08c-1b0266588a21)
 
+![스크린샷 2024-04-02 010713](https://github.com/sookite22/SmartDivice_24/assets/162407612/311e416f-83ce-42fe-9760-76627dc242d2)
+![스크린샷 2024-04-02 010744](https://github.com/sookite22/SmartDivice_24/assets/162407612/9ff36076-3827-414d-933a-464024e23b36)
+![스크린샷 2024-04-02 010824](https://github.com/sookite22/SmartDivice_24/assets/162407612/5807ac98-d1d6-41cb-b4be-51635396a252)
+
 #### 스마트폰과 연결
 * __nRF Connect for Mobile__ 앱을 설치한다. 
 ![KakaoTalk_20240401_234601061](https://github.com/sookite22/SmartDivice_24/assets/162407612/97ce3edc-bed8-4e25-9a1f-4984705889e0)
