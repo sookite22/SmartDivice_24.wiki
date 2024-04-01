@@ -28,8 +28,13 @@
 ### 2.1.1. 블루투스 클래식 방식으로 스마트폰과 통신
 #### 코드 작성
 ![스크린샷 2024-03-27 161308](https://github.com/sookite22/SmartDivice_24/assets/162407612/fc505255-153f-45da-b53d-02253584e2b5)
+> Red LED
+>> Green LED
+>>> Blue LED
+>>>> White LED
 
-####
+#### 결과 확인
+![KakaoTalk_20240401_164442950](https://github.com/sookite22/SmartDivice_24/assets/162407612/ad4aaedf-c6ef-4773-b5ef-86a5192868e7)
 
 ----------------------------------------------------------
 ## 2.2. BLE 방식
