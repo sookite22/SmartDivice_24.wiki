@@ -80,12 +80,25 @@
 >> Green LED - analogWrite(GREEN_PIN, 0); 으로 설정
 >>> Blue LED - analogWrite(BLUE_PIN, 0); 으로 설정
 >>>> White LED - 모든 핀을 0으로 설정
+* 각 색상 핀을 0으로 설정하면 해당 색상이 켜지고, 255로 설정하면 해당 색상이 꺼진다. 즉 캐소드 타입의 LED와 반대로 PWM값을 설정하여 제어해야 한다. 
 
 #### 결과 확인
 ![KakaoTalk_20240401_164442950](https://github.com/sookite22/SmartDivice_24/assets/162407612/ad4aaedf-c6ef-4773-b5ef-86a5192868e7)
 
 ### 2.2.2. BLE 통신으로 RGB 제어
+#### 코드 작성
+* UUID(Universally Unique Identifier): 고유한 식별자를 나타낸다. https://www.uuidgenerator.net/ 에서 새로운 UUID를 생성하여 사용한다. 
+![스크린샷 2024-04-02 003124](https://github.com/sookite22/SmartDivice_24/assets/162407612/8af63e39-e2e9-487b-b08c-1b0266588a21)
 
+#### 스마트폰과 연결
+* nRF Connect for Mobile 앱을 설치한다. 
+![KakaoTalk_20240401_234601061](https://github.com/sookite22/SmartDivice_24/assets/162407612/97ce3edc-bed8-4e25-9a1f-4984705889e0)
+
+* 앱에서 RGB LED Control을 연결한다. 
+![KakaoTalk_20240402_003801903](https://github.com/sookite22/SmartDivice_24/assets/162407612/efed6b57-0a06-4f07-95a5-bcdbeb8b10d5)
+![KakaoTalk_20240402_003801903_01](https://github.com/sookite22/SmartDivice_24/assets/162407612/8d101f48-d65f-4d8b-933b-9953b5959650)
+![KakaoTalk_20240402_003801903_05](https://github.com/sookite22/SmartDivice_24/assets/162407612/f921fa7e-91a7-4db9-8dcc-fd8d53a23d86)
+![KakaoTalk_20240402_003801903_04](https://github.com/sookite22/SmartDivice_24/assets/162407612/f630d681-b997-4f0e-8e2b-c197a8a1d154)
 
 # 후기
 블루투스는 헤드셋에서 시작된 기술이기도 하다. 
