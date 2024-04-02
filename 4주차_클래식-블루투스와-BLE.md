@@ -51,7 +51,7 @@
 ![KakaoTalk_20240401_231408886_01](https://github.com/sookite22/SmartDivice_24/assets/162407612/79fa2b46-4e7d-4958-a7ef-fe4859f2759c)
 ------------------------------------------------------------------
 #### 결과 확인
-* Tools > Serial Monitor
+* _Tools > Serial Monitor_
 
 ![스크린샷 2024-04-01 230433](https://github.com/sookite22/SmartDivice_24/assets/162407612/6bfcbd1b-008f-4944-bc43-2a9c8ecdc290)
 * 시리얼 모니터를 통해 통신 결과를 확인할 수 있다. 
@@ -90,6 +90,8 @@
 * UUID(Universally Unique Identifier): 고유한 식별자를 나타낸다. https://www.uuidgenerator.net/ 에서 새로운 UUID를 생성하여 사용한다. 
 ![스크린샷 2024-04-02 003124](https://github.com/sookite22/SmartDivice_24/assets/162407612/8af63e39-e2e9-487b-b08c-1b0266588a21)
 
+
+* 헤더 파일과 핀 번호를 추가로 정의해주었다. 
 ![스크린샷 2024-04-02 010713](https://github.com/sookite22/SmartDivice_24/assets/162407612/311e416f-83ce-42fe-9760-76627dc242d2)
 ![스크린샷 2024-04-02 010744](https://github.com/sookite22/SmartDivice_24/assets/162407612/9ff36076-3827-414d-933a-464024e23b36)
 ![스크린샷 2024-04-02 010824](https://github.com/sookite22/SmartDivice_24/assets/162407612/5807ac98-d1d6-41cb-b4be-51635396a252)
