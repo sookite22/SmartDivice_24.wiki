@@ -4,6 +4,6 @@
 * [2주차_내장 LED 제어](https://github.com/soomal22/SmartDivice_24/wiki/2%EC%A3%BC%EC%B0%A8_%EB%82%B4%EC%9E%A5-LED-%EC%A0%9C%EC%96%B4)
 * [3주차_외부 LED 제어](https://github.com/sookite22/SmartDivice_24/wiki/3%EC%A3%BC%EC%B0%A8_%EC%99%B8%EB%B6%80-LED-%EC%A0%9C%EC%96%B4)
 * [4주차_블루투스 통신](https://github.com/sookite22/SmartDivice_24/wiki/4%EC%A3%BC%EC%B0%A8_%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%ED%86%B5%EC%8B%A0)
-* [5주차_웹 서버](https://github.com/sookite22/SmartDivice_24/wiki/5%EC%A3%BC%EC%B0%A8_%EC%9B%B9-%EC%84%9C%EB%B2%84)
+* [5주차_웹 서버](https://github.com/sookite22/SmartDivice_24/wiki/5%EC%A3%BC%EC%B0%A8_%EC%9B%B9-%EC%84%9C%EB%B2%84%EC%99%80-HTML)
 * [7주차_웹 서버2]()
 ---------------------------
