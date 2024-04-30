@@ -7,4 +7,4 @@
 * [5주차_웹과 HTML_웹 서버(1)](https://github.com/sookite22/SmartDivice_24/wiki/5%EC%A3%BC%EC%B0%A8_%EC%9B%B9%EA%B3%BC-HTML_%EC%9B%B9-%EC%84%9C%EB%B2%84(1))
 * [7주차_IP와 포트 포워딩_웹 서버(2)](https://github.com/sookite22/SmartDivice_24/wiki/7%EC%A3%BC%EC%B0%A8_IP%EC%99%80-%ED%8F%AC%ED%8A%B8-%ED%8F%AC%EC%9B%8C%EB%94%A9_%EC%9B%B9-%EC%84%9C%EB%B2%84(2))
 ---------------------------
-* [8주차_웹 서버와 유동 IP](https://github.com/sookite22/SmartDivice_24/wiki/8%EC%A3%BC%EC%B0%A8_%EC%9B%B9-%EC%84%9C%EB%B2%84%EC%99%80-%EC%9C%A0%EB%8F%99-IP)
+* [8주차_유동 IP와 자가 서버 구축_웹 서버(3)](https://github.com/sookite22/SmartDivice_24/wiki/8%EC%A3%BC%EC%B0%A8_%EC%9C%A0%EB%8F%99-IP%EC%99%80-%EC%9E%90%EA%B0%80-%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%B6%95_%EC%9B%B9-%EC%84%9C%EB%B2%84(3))
