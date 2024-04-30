@@ -273,8 +273,8 @@ void loop(){
 #include <Adafruit_Sensor.h>
 #include <DHT.h>
 
-const char* ssid = "WEBSERVER";
-const char* password = "20240403";
+const char* ssid = "네트워크_SSID";
+const char* password = "네트워크_비밀번호";
 
 #define DHTPIN 18     // DHT 센서에 연결된 디지털 핀
 #define DHTTYPE DHT11    
@@ -376,7 +376,7 @@ void loop(){
 
 ![스크린샷 2024-04-30 191656](https://github.com/sookite22/SmartDivice_24/assets/162407612/06c51dcc-9090-4b61-a318-2f431a45c638)
 
-#### 6) 프롬프트 창에서 확인한 url을 외부 네트워크에 있는 브라우저 주소창에 입력하면 같은 결과 화면이 확인된다. 
+#### 6) 프롬프트 창에서 확인한 url을 외부 네트워크에 있는 브라우저 주소창에 입력하면 같은 결과 창이 뜨는 것을 확인할 수 있다. 
 
 # 후기
- 
+ 온습도 센서 모듈을 작동시키는 데에 그치는 것이 아니라, 직접 웹 서버를 구축하고 외부에서의 접속을 가능하게 하는 과정을 직접 실행해보았다. 이를 통해 유동 IP와 DDNS 서비스 등 네트워크에 대한 이해력이 크게 향상되었다. 
