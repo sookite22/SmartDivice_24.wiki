@@ -48,7 +48,7 @@
 사용자가 웹 브라우저를 통해 URL을 입력하면 해당 URL에 대한 요청을 보내고, 받은 파일을 해석하여 웹 페이지를 화면에 표시한다. 
 대표적으로 구글 크롬, 모질라 파이어폭스, 마이크로소프트 엣지 등이 웹 브라우저로 사용된다. 
 
-![img](https://github.com/sookite22/SmartDivice_24/assets/162407612/6effe7ef-1020-4e70-b6cf-478dcfd206b7)
+![img](https://github.com/sookite22/SmartDivice_24/assets/162407612/01104246-822f-46ba-983d-5444be1c288a)
 
 > 사용자가 웹 브라우저를 통해 웹 페이지의 URL 입력.
 웹 브라우저는 입력된 URL을 해석하고 해당 웹 서버에 요청 전송. 
