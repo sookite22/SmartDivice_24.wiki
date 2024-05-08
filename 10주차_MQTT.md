@@ -67,6 +67,7 @@ void loop() {
 ## 2. 초음파 센서값 Publish
 ### 라이브러리 설치
 * __'PubSubClient by Nick O’Leary'__ 를 검색하고 설치한다. 
+
 ![스크린샷 2024-05-08 142944](https://github.com/sookite22/SmartDivice_24/assets/162407612/189f771f-dd8f-4cb3-a18b-549b243863d8)
 
 ### 코드 작성
