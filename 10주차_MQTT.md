@@ -13,6 +13,7 @@
 
 ### 초음파 센서
 > 음파 파동을 사용하여 거리를 측정하는 센서이다. 
+![스크린샷 2024-05-08 144732](https://github.com/sookite22/SmartDivice_24/assets/162407612/ce7eda20-b89a-4248-b96f-ee14d59f2a95)
 
 ### 회로 연결
 ![스크린샷 2024-05-08 141245](https://github.com/sookite22/SmartDivice_24/assets/162407612/edc8e68d-75f2-4810-acce-eb703ef178a7)
