@@ -240,7 +240,7 @@ float readUltrasonicSensor() {
   return distance;
 }
 ```
-* 위 코드에서는 ESP32 디바이스가 초음파 센서 값을 측정하고 MQTT 프로토콜을 사용하여 해당 값을 브로커에 발행하는 역할을 하고 있다. 이를 위한 몇 가지 구성 요소를 살펴보자. 
+* 위 코드에서는 ESP32 디바이스가 초음파 센서 값을 측정하고 MQTT 프로토콜을 사용하여 해당 값을 브로커에 발행하는 역할을 하고 있다. 이를 위한 몇 가지 구성 요소를 살펴보자.       
 
 ```cpp
 WiFiClient espClient;
