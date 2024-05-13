@@ -238,6 +238,70 @@ float readUltrasonicSensor() {
   return distance;
 }
 ```
+* 위 코드에서는 ESP32 디바이스가 초음파 센서 값을 측정하고 MQTT 프로토콜을 사용하여 해당 값을 브로커에 발행하는 역할을 하고 있다. 이를 위한 몇 가지 구성 요소를 살펴보자. 
+
+```cpp
+WiFiClient espClient;
+PubSubClient client(espClient);
+```
+* 위 코드는 ESP32에서 _WiFi 연결 및 MQTT 클라이언트를 설정_ 한다. WiFiClient는 ESP32와 WiFi 네트워크 간 연결을 관리하고 PubSubClient는 MQTT 프로토콜을 통해 메시지를 발행하고 구독하는 기능을 제공하고 있다.
+
+```cpp
+void reconnect() {
+  // 연결이 될 때까지 반복
+  while (!client.connected()) {
+    Serial.print("MQTT 연결 시도 중...");
+    // 랜덤 클라이언트 ID 생성
+    String clientId = "ESP32Client-";
+    clientId += String(random(0xffff), HEX);
+    Serial.print("클라이언트 ID: ");
+    Serial.println(clientId);
+    // 연결 시도
+    if (client.connect(clientId.c_str())) {
+      Serial.println("연결됨");
+    } else {
+      Serial.print("실패, rc=");
+      Serial.print(client.state());
+      Serial.println(" 5초 후 다시 시도");
+      // 5초 대기 후 다시 시도
+      delay(5000);
+    }
+  }
+}
+``` 
+* 위 코드는 _MQTT 브로커에 재연결_ 하는 함수이다. 클라이언트가 연결되지 않은 경우에만 실행되며, 랜덤한 클라이언트 ID를 생성하여 브로커에 연결을 시도한다. 
+
+```cpp
+void loop() {
+  if (!client.connected()) {
+    reconnect();
+  }
+  // 클라이언트가 메시지를 처리하고 서버와 연결 유지
+  client.loop();
+
+  long now = millis();
+  if (now - lastMsgTime > 1000) {  //1초 간격
+    lastMsgTime = now;
+    // 초음파 센서 값을 읽어옵니다.
+    float sensorValue = readUltrasonicSensor();
+    char sensorString[8];
+    dtostrf(sensorValue, 1, 2, sensorString);
+    client.publish("user1/esp32/ultra", sensorString);
+  }
+}
+```
+* 위 코드는 _브로커에 메시지를 발행_ 하는 부분이다. 초음파 센서 값을 측정하여 "user1/esp32/ultra"라는 주제로 메시지를 발행하고, 해당 메시지에는 센서 값이 포함된다. 1초마다 실행되어 메시지를 주기적으로 발행한다. 
+
+```cpp
+if (now - lastMsgTime > 1000) {  //1초 간격
+  lastMsgTime = now;
+  float sensorValue = readUltrasonicSensor();
+  char sensorString[8];
+  dtostrf(sensorValue, 1, 2, sensorString);
+  client.publish("user1/esp32/ultra", sensorString);
+}
+```
+* 위 코드는 _메시지를 발행하는 조건을 확인_ 하는 부분이다. 1초마다 메시지를 발행하기 위해 현재 시간과 이전 메시지 발행 시간을 비교하여 일정 시간 간격을 유지한다. 
 
 ### 결과 확인
 * __MQTT dashboard__ 앱을 설치한다. 
