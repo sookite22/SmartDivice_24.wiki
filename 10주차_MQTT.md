@@ -3,6 +3,7 @@
 * 실습
   * 초음파 센서 거리 측정
   * 초음파 센서값 Publish
+  * 능동 부저 제어
 * 후기
 
 # MQTT(Message Queuing Telemetry Transport)란?
@@ -63,7 +64,7 @@ void loop() {
 ![스크린샷 2024-05-08 142124](https://github.com/sookite22/SmartDivice_24/assets/162407612/816b5297-4773-4ab8-b389-1d7871c3e312)
 
 * 센서에 손을 대보면 1초 간격으로 초음파 센서와 물체와의 거리가 측정되는 것을 확인할 수 있다. 
-
+-------------------------------------------------------------
 ## 2. 초음파 센서값 Publish
 ### 라이브러리 설치
 * __'PubSubClient by Nick O’Leary'__ 를 검색하고 설치한다. 
@@ -183,6 +184,136 @@ float readUltrasonicSensor() {
 ### 결과 확인
 * __MQTT dashboard__ 앱을 설치한다. 
 
+-----------------------------------------------------------------
+## 3. 능동 부저 제어
+### 능동 부저
+> 전기 신호를 가지고 직접 소리를 발생시키는 부저이다. 
+
+![스크린샷 2024-05-13 153948](https://github.com/sookite22/SmartDivice_24/assets/162407612/17160f78-0239-408f-98b1-2dee72e40a33)
+
+### 회로 연결
+![스크린샷 2024-05-13 154021](https://github.com/sookite22/SmartDivice_24/assets/162407612/b61ebdcb-ee7f-4b9d-b2ba-8db95eaec859)
+
+### 코드 작성
+```cpp
+const int buzzerPin = 2; //led 핀 번호 설절
+ 
+void setup (){
+  pinMode (buzzerPin,OUTPUT );//buzzerPin 을 출력으로 설정
+}
+ 
+void loop (){
+  digitalWrite (buzzerPin, HIGH ); //buzzerPin 에 HIGH 값 쓰기
+  delay (500 ); // 0.5 초 기다리기
+  digitalWrite (buzzerPin, LOW ); //buzzerPin 에 LOW 값 쓰기
+  delay (1000 ); // 1 초 기다리기
+}
+```
+
+### 결과 확인
+
+---------------------------------------------------------------
+## 4. 능동 부저 Subcriber
+### 코드 작성
+```cpp
+#include <WiFi.h>
+#include <PubSubClient.h>
+ 
+// 다음 변수들을 당신의 SSID와 비밀번호로 대체하세요.
+const char* ssid = "여기에_당신의_SSID_입력";
+const char* password = "여기에_당신의_비밀번호_입력";
+
+// MQTT 브로커 IP 주소를 여기에 입력하세요 (예: "192.168.1.144")
+const char* mqtt_server = "test.mosquitto.org";
+const int mqttPort = 1883 ;
+const char * mqttTopic = "user1/esp32/buzzer"; // 사용자에 맞게 변경
+const int buzzerPin = 2 ; // 부저에 연결된 GPIO 핀 번호
+ 
+WiFiClient espClient;
+PubSubClient client(espClient);
+
+void setup_wifi() {
+  delay(10);
+  // Wi-Fi 네트워크에 연결 시작
+  Serial.println();
+  Serial.print("연결 중인 Wi-Fi: ");
+  Serial.println(ssid);
+
+  WiFi.begin(ssid, password);
+
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+
+  Serial.println("");
+  Serial.println("Wi-Fi 연결됨");
+  Serial.println("IP 주소: ");
+  Serial.println(WiFi.localIP());
+}
+ 
+void setup(){
+    // 시리얼 통신 초기화
+  Serial.begin(115200);
+  // Wi-Fi 연결 설정
+  setup_wifi();
+
+  client.setServer(mqtt_server, mqttPort);
+  client.setCallback(callback);
+ 
+  // 부저 핀을 출력 모드로 설정
+  pinMode(buzzerPin,OUTPUT);
+}
+ 
+void loop(){
+  if(!client.connected()){
+    reconnect();
+  }
+  client.loop();//MQTT 클라이언트를 유지하기 위해 호출
+}
+ 
+void callback(char*topic , byte *payload , unsigned int length){
+  Serial.print("Receivedmessage: ");
+  Serial.print(topic);
+  Serial.print(" ");
+  for(int i = 0 ; i <length;i++){
+    Serial.print((char)payload[i]);
+  }
+  Serial.println();
+ 
+  if(strcmp(topic, mqttTopic)== 0){
+    if(payload[0] == '1'){
+     // 부저를 켜는 코드 작성
+     digitalWrite(buzzerPin, HIGH); 
+    }else if(payload[0] == '0'){
+     // 부저를 끄는 코드 작성
+     digitalWrite(buzzerPin, LOW); 
+    }
+  }
+}
+ 
+void reconnect(){
+  while(!client.connected()){
+    Serial.print("Connectingto MQTT Broker...");
+   String clientId = "ESP32Client-";
+   clientId += String(random(0xffff), HEX);
+    if(client.connect(clientId.c_str())){
+     Serial.println("Connected to MQTT Broker");
+     client.subscribe(mqttTopic);
+    }else {
+     Serial.print("Failed, rc=");
+     Serial.print(client.state());
+     Serial.println("Retrying in 5 seconds...");
+     delay(5000);
+    }
+  }
+}
+```
+
+### '부저' 대시 보드 생성
+
+
+### 결과 확인
 
 # 후기
  
