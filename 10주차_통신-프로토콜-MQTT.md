@@ -242,16 +242,15 @@ float readUltrasonicSensor() {
 ```
 * 위 코드에서는 ESP32 디바이스가 초음파 센서 값을 측정하고 MQTT 프로토콜을 사용하여 해당 값을 브로커에 발행하는 역할을 하고 있다. 이를 위한 몇 가지 구성 요소를 살펴보자. 
 
-
-
-
-
+***
 
 ```cpp
 WiFiClient espClient;
 PubSubClient client(espClient);
 ```
 * 위 코드는 ESP32에서 _WiFi 연결 및 MQTT 클라이언트를 설정_ 한다. WiFiClient는 ESP32와 WiFi 네트워크 간 연결을 관리하고 PubSubClient는 MQTT 프로토콜을 통해 메시지를 발행하고 구독하는 기능을 제공하고 있다.
+
+***
 
 ```cpp
 void reconnect() {
@@ -278,6 +277,8 @@ void reconnect() {
 ``` 
 * 위 코드는 _MQTT 브로커에 재연결_ 하는 함수이다. 클라이언트가 연결되지 않은 경우에만 실행되며, 랜덤한 클라이언트 ID를 생성하여 브로커에 연결을 시도한다. 
 
+***
+
 ```cpp
 void loop() {
   if (!client.connected()) {
@@ -298,6 +299,8 @@ void loop() {
 }
 ```
 * 위 코드는 _브로커에 메시지를 발행_ 하는 부분이다. 초음파 센서 값을 측정하여 "user1/esp32/ultra"라는 주제로 메시지를 발행하고, 해당 메시지에는 센서 값이 포함된다. 1초마다 실행되어 메시지를 주기적으로 발행한다. 
+
+***
 
 ```cpp
 if (now - lastMsgTime > 1000) {  //1초 간격
