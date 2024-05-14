@@ -485,7 +485,10 @@ void reconnect(){
 다음과 같이 설정한 후 CREATE 버튼을 클릭한다. 
 ![KakaoTalk_20240514_212354661_06](https://github.com/sookite22/SmartDivice_24/assets/162407612/2ed019e2-55aa-4565-94d6-7efbd62dfaa7)
 
+* 위젯에서 토글을 on하면 “user1/esp32/buzzer 1” 메시지가 전달되고 부저가 울리는 것을 확인할 수 있다. 
+* 위젯에서 토글을 off하면 “user1/esp32/buzzer 0” 메시지가 전달되고 부저가 꺼지는 것을 확인할 수 있다. 
 
+![KakaoTalk_20240514_213354199](https://github.com/sookite22/SmartDivice_24/assets/162407612/2ea8d831-c2f1-43fd-961f-3425408bb1dd)
 
 
 # 후기
