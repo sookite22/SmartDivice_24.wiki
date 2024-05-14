@@ -315,23 +315,18 @@ if (now - lastMsgTime > 1000) {  //1초 간격
 
 ### 결과 확인
 먼저 _MQTT 앱_ 을 설치한다. 
-
 ![KakaoTalk_20240514_202617624](https://github.com/sookite22/SmartDivice_24/assets/162407612/bac649e1-0013-4d4b-9b46-e97032131e69)
 
 다음과 같이 설정한 후 CREATE 버튼을 클릭하여 브로커를 생성한다. 
-
-![KakaoTalk_20240514_202957733](https://github.com/sookite22/SmartDivice_24/assets/162407612/c1f99a53-190e-4210-a635-bac2bdd735a3)
+![KakaoTalk_20240514_202957733(1)](https://github.com/sookite22/SmartDivice_24/assets/162407612/d601af07-7275-431b-9c74-f6d6d13dcd1b)
 
 'ADD PANNEL'을 클릭한 후 'text Log'를 선택한다. 
-
 ![스크린샷 2024-05-14 204611](https://github.com/sookite22/SmartDivice_24/assets/162407612/1cff7637-3b1d-4324-aaa8-5235deb5c24b)
 
 다음과 같이 설정한 후 CREATE 버튼을 클릭한다. 
-
 ![스크린샷 2024-05-14 204841](https://github.com/sookite22/SmartDivice_24/assets/162407612/d03d6cd1-6fd0-40cc-a5f7-2fd06d6958d2)
 
 그러면 다음과 같이 위젯에서 결과값을 확인할 수 있다. 
-
 ![스크린샷 2024-05-14 205154](https://github.com/sookite22/SmartDivice_24/assets/162407612/bdfae69e-b01e-4c06-9867-d37fc63370e1)
 
 -----------------------------------------------------------------
