@@ -469,6 +469,21 @@ void reconnect(){
 
 ### 결과 확인
 '부저' 대시 보드를 생성한다. 
+같은 브로커를 사용할 것이므로 “Add new dashboard”를 선택한다. 
+
+![KakaoTalk_20240514_212354661](https://github.com/sookite22/SmartDivice_24/assets/162407612/a7111545-271a-41ed-90a7-498596ae39f6)
+
+대시보드 이름을 입력하고 CREATE 버튼을 클릭한다. 
+![KakaoTalk_20240514_212354661_01](https://github.com/sookite22/SmartDivice_24/assets/162407612/43e0f403-4588-45f7-93b3-3e9dbb823b7f)
+
+화면 하단 '부저' 대시 보드를 클릭한 후 ‘Add Panel’을 클릭한다. 
+![KakaoTalk_20240514_212354661_03](https://github.com/sookite22/SmartDivice_24/assets/162407612/111938fd-c627-4e5f-b71b-e3bc4da52147)
+
+'Switch'를 선택한다. 
+![KakaoTalk_20240514_212354661_04](https://github.com/sookite22/SmartDivice_24/assets/162407612/b43cb00d-dda9-4075-8748-af7bc4bad521)
+
+다음과 같이 설정한 후 CREATE 버튼을 클릭한다. 
+![KakaoTalk_20240514_212354661_06](https://github.com/sookite22/SmartDivice_24/assets/162407612/2ed019e2-55aa-4565-94d6-7efbd62dfaa7)
 
 
 
