@@ -365,8 +365,12 @@ void loop (){
 
 https://github.com/sookite22/SmartDivice_24/assets/162407612/f67751a8-9738-4b5e-92bc-0f6d13558e53
 
+1초 간격으로 소리가 나는 것을 확인할 수 있다. 
+
 ---------------------------------------------------------------
 ## 2.4. 능동 부저 Subcriber
+"user1/esp32/buzzer"토픽을 구독하고, 해당 토픽으로 전송된 메시지를 수신하여 부저를 켜고 끄는 Subscriber이다. 
+
 ### 코드 작성
 ```cpp
 #include <WiFi.h>
