@@ -328,11 +328,10 @@ if (now - lastMsgTime > 1000) {  //1초 간격
 
 다음과 같이 설정한 후 CREATE 버튼을 클릭한다. 
 
-![스크린샷 2024-05-14 204841](https://github.com/sookite22/SmartDivice_24/assets/162407612/d03d6cd1-6fd0-40cc-a5f7-2fd06d6958d2)
+![KakaoTalk_20240514_214048300_02](https://github.com/sookite22/SmartDivice_24/assets/162407612/97b98b76-9501-44c4-bf8a-4c4e4e64d7ba)
 
 그러면 다음과 같이 위젯에서 결과값을 확인할 수 있다. 
-
-![스크린샷 2024-05-14 205154](https://github.com/sookite22/SmartDivice_24/assets/162407612/bdfae69e-b01e-4c06-9867-d37fc63370e1)
+![KakaoTalk_20240514_214048300_01](https://github.com/sookite22/SmartDivice_24/assets/162407612/f795f807-8c03-4356-b930-bf7143bc0ee3)
 
 -----------------------------------------------------------------
 ## 2.3. 능동 부저 제어
