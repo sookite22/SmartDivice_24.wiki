@@ -314,7 +314,25 @@ if (now - lastMsgTime > 1000) {  //1초 간격
 * 위 코드는 _메시지를 발행하는 조건을 확인_ 하는 부분이다. 1초마다 메시지를 발행하기 위해 현재 시간과 이전 메시지 발행 시간을 비교하여 일정 시간 간격을 유지한다. 
 
 ### 결과 확인
-* __MQTT dashboard__ 앱을 설치한다. 
+먼저 _MQTT 앱_ 을 설치한다. 
+
+![KakaoTalk_20240514_202617624](https://github.com/sookite22/SmartDivice_24/assets/162407612/bac649e1-0013-4d4b-9b46-e97032131e69)
+
+다음과 같이 설정한 후 CREATE 버튼을 클릭하여 브로커를 생성한다. 
+
+![KakaoTalk_20240514_202957733](https://github.com/sookite22/SmartDivice_24/assets/162407612/c1f99a53-190e-4210-a635-bac2bdd735a3)
+
+'ADD PANNEL'을 클릭한 후 'text Log'를 선택한다. 
+
+![스크린샷 2024-05-14 204611](https://github.com/sookite22/SmartDivice_24/assets/162407612/1cff7637-3b1d-4324-aaa8-5235deb5c24b)
+
+다음과 같이 설정한 후 CREATE 버튼을 클릭한다. 
+
+![스크린샷 2024-05-14 204841](https://github.com/sookite22/SmartDivice_24/assets/162407612/d03d6cd1-6fd0-40cc-a5f7-2fd06d6958d2)
+
+그러면 다음과 같이 위젯에서 결과값을 확인할 수 있다. 
+
+![스크린샷 2024-05-14 205154](https://github.com/sookite22/SmartDivice_24/assets/162407612/bdfae69e-b01e-4c06-9867-d37fc63370e1)
 
 -----------------------------------------------------------------
 ## 2.3. 능동 부저 제어
