@@ -64,7 +64,132 @@
 ![스크린샷 2024-05-16 110432](https://github.com/sookite22/SmartDivice_24/assets/162407612/af7e299b-3d24-455c-ae9c-19db0685de15)
 
 ### 5단계 - 라이브러리 설치
+1. _“Firebase ESP32 Client by Mobizt”_ 를 검색하고 설치한다. 
 
+![스크린샷 2024-05-16 111004](https://github.com/sookite22/SmartDivice_24/assets/162407612/0c82d596-eb56-4eb6-8d8a-2d6377cd450c)
+* 가장 최신 버전에서는 에러가 발생하므로 위와 동일한 4.3.10 버전으로 다운로드한다. 
+
+### 코드 작성
+```cpp
+#include <WiFi.h>
+#include <FirebaseESP32.h>
+
+//Provide the token generation process info.
+#include "addons/TokenHelper.h"
+//Provide the RTDB payload printing info and other helper functions.
+#include "addons/RTDBHelper.h"
+
+// Firebase 설정
+#define FIREBASE_HOST "your_firebase_host"
+#define FIREBASE_AUTH "your_firebase_auth"
+#define WIFI_SSID "your_wifi_ssid"
+#define WIFI_PASSWORD "your_wifi_password"
+
+// 내장 LED 핀 설정
+#define LED_PIN 2
+
+// Firebase 객체 생성
+FirebaseData firebaseData;
+
+FirebaseAuth auth;
+FirebaseConfig config;
+bool signupOK = false;
+unsigned long sendDataPrevMillis = 0;
+
+void setup_wifi() {
+  delay(10);
+  // Wi-Fi 네트워크에 연결 시작
+  Serial.println();
+  Serial.print("연결 중인 Wi-Fi: ");
+  Serial.println(WIFI_SSID);
+
+  WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
+
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+
+  Serial.println("");
+  Serial.println("Wi-Fi 연결됨");
+  Serial.println("IP 주소: ");
+  Serial.println(WiFi.localIP());
+}
+
+void setup() {
+  // 시리얼 통신 초기화
+  Serial.begin(115200);
+
+  // WiFi 연결
+  setup_wifi();
+
+  // API 키를 할당합니다.(필수)
+  config.api_key = FIREBASE_AUTH;
+
+  //RTDB URL을 할당합니다.(필수)
+  config.database_url = FIREBASE_HOST;
+
+  /* Sign up */
+  if (Firebase.signUp(&config, &auth, "", "")){
+    Serial.println("ok");
+    signupOK = true;
+  }
+  else{
+    Serial.printf("%s\n", config.signer.signupError.message.c_str());
+  }
+
+  // 긴 실행 시간이 필요한 토큰 생성 작업을 위한 콜백 함수를 할당합니다.
+  config.token_status_callback = tokenStatusCallback; 
+
+  Firebase.begin(&config, &auth);
+  Firebase.reconnectWiFi(true);
+  // 내장 LED 핀 설정
+  pinMode(LED_PIN, OUTPUT);
+
+  // "/ledState" 경로를 0으로 초기화
+  if (Firebase.ready() && signupOK)
+  {
+    if (Firebase.RTDB.setInt(&firebaseData, "/ledState", 0)){
+      Serial.println("PASSED");
+      Serial.println("PATH: " + firebaseData.dataPath());
+      Serial.println("TYPE: " + firebaseData.dataType());
+    }
+    else {
+      Serial.println("FAILED");
+      Serial.println("REASON: " + firebaseData.errorReason());
+    }
+  }
+}
+void loop() {
+  // Firebase.ready() 함수는 인증 작업을 처리하기 위해 반복적으로 호출되어야 합니다.
+  if (Firebase.ready() && signupOK && \
+  (millis() - sendDataPrevMillis > 2000 || sendDataPrevMillis == 0))
+  {
+    sendDataPrevMillis = millis();
+
+    // Firebase에서 LED 상태 가져오기
+    int ledState = 0;
+    if (Firebase.RTDB.getInt(&firebaseData, "/ledState")) {
+      if (firebaseData.dataType() == "int") {
+        ledState = firebaseData.intData();
+        Serial.println(ledState);
+        if (ledState == 1) {
+          digitalWrite(LED_PIN, HIGH);
+        } else {
+          digitalWrite(LED_PIN, LOW);
+        }
+      }
+    }
+    else {
+        Serial.println(firebaseData.errorReason());
+    }
+  }
+}
+```
+
+### 결과 확인
+
+* Firebase의 ledState값에 따라 ESP32의 내장 LED가 켜지거나 꺼짐을 확인할 수 있다. 
 
 ## 2. 빛 감지 센서값 읽기
 * // cds 설명 추가
