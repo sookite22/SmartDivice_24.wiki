@@ -5,7 +5,8 @@
   * 빛 감지 센서값 읽기
     * 빛 감지 센서(조도 센서)
   * 빛 감지 센서값 데이터 로깅
-  * (그래프화)
+  * Firebase 데이터 활용 - 저장된 빛 센서의 변화량을 실시간으로 표시
+    * Firebase 웹 앱 호스팅
 * 후기
 
 # Firebase란?
@@ -23,7 +24,7 @@
 ## 1. Firebase 프로젝트 만들기(LED 제어)
 대표적인 데이터 베이스인 Firebase에 ESP32의 센서값을 저장하는 프로젝트를 해보자. 
 
-### 1단계 - Firebase 프로젝트 생
+### 1단계 - Firebase 프로젝트 생성
 1. "Firebase 콘솔(https://console.firebase.google.com)" 에 구글 아이디로 로그인한다. 
 
 2. 로그인 첫 화면에서 "프로젝트 만들기"를 선택한다. 
@@ -230,7 +231,7 @@ void loop() {
 
 ![스크린샷 2024-05-16 114953](https://github.com/sookite22/SmartDivice_24/assets/162407612/91c1feb4-aea7-46f9-969a-3316877b15c7)
 
-## 3. 빛 감지 센서값 데이터 로깅
+## 3.1. 빛 감지 센서값 데이터 로깅
 * ESP32의 타임스탬프를 사용하여 Firebase 실시간 데이터베이스에 데이터 로깅하는 법을 알아보자. 
 
 ### 코드 작성
@@ -248,7 +249,6 @@ void loop() {
 #define FIREBASE_AUTH "your_firebase_auth"  //"AIzaSyDpwhvYS26vq2UowbTusA502vJucotAPMI"
 #define WIFI_SSID "your_wifi_ssid"
 #define WIFI_PASSWORD "your_wifi_password"
-
 
 // Firebase 객체 정의
 FirebaseData fbdo;
@@ -372,7 +372,7 @@ void loop() {
 
 * room1 폴더에 20초마다 새로운 노드가 생기는 것을 확인할 수 있다. 
 
-## 4. Firebase 데이터 활용
+## 4.1 Firebase 데이터 활용
 EPS32에 시간대별로 저장된 빛 센서의 변화량을 실시간으로 표시해 주는 앱을 만들어 보자. 
 
 ### 1단계 - 앱 등록
@@ -395,6 +395,8 @@ EPS32에 시간대별로 저장된 빛 센서의 변화량을 실시간으로 �
 
 ### 결과 확인
 * 브라우저 창에서 열어주면 ESP32에서 보내서 Firebase에 저장되는 데이터들이 실시간으로 그래프로 그려지는 것을 확인할 수 있다. 
+
+## 4.2. Firebase 웹 앱 호스팅
 
 
 # 후기
