@@ -11,7 +11,7 @@
 
 # 실습
 * Firebase와 데이터베이스로 인증 기능 위주로 실습을 할 것이다. 이는 크게 4가지로 구성된다. 
-![스크린샷 2024-05-16 095628](https://github.com/sookite22/SmartDivice_24/assets/162407612/5ea3594f-bcaa-47d4-ad5a-e21a1492830c)
+![스크린샷 2024-05-16 095628(1)](https://github.com/sookite22/SmartDivice_24/assets/162407612/ebfd264e-1048-4b85-94de-903bdb9d519e)
 
 ## 1. Firebase 프로젝트 만들기(LED 제어)
 
