@@ -11,7 +11,7 @@
 
 # 실습
 * Firebase와 데이터베이스로 인증 기능 위주로 실습을 할 것이다. 이는 크게 4가지로 구성된다. 
-![스크린샷 2024-05-16 095628](https://github.com/sookite22/SmartDivice_24/assets/162407612/c81a5258-12cd-49ad-90c8-a2b3f506e984)
+![스크린샷 2024-05-16 095628](https://github.com/sookite22/SmartDivice_24/assets/162407612/5ea3594f-bcaa-47d4-ad5a-e21a1492830c)
 
 ## 1. Firebase 프로젝트 만들기(LED 제어)
 
@@ -21,3 +21,9 @@
 ## 3. 빛 감지 센서값 데이터 로깅
 
 ## 4. 위 센서값을 그래프 등으로 표현(대시보드)
+
+
+
+
+# 후기
+ 
