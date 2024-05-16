@@ -226,15 +226,175 @@ void loop() {
 ```
 
 ### 결과 확인
-![스크린샷 2024-05-16 114953](https://github.com/sookite22/SmartDivice_24/assets/162407612/91c1feb4-aea7-46f9-969a-3316877b15c7)
-
 * 시리얼 모니터를 통해 빛 감지 센서를 가리면 값이 감소하고 빛을 비추면 값이 증가하는 것을 확인할 수 있다. 
 
+![스크린샷 2024-05-16 114953](https://github.com/sookite22/SmartDivice_24/assets/162407612/91c1feb4-aea7-46f9-969a-3316877b15c7)
+
 ## 3. 빛 감지 센서값 데이터 로깅
+* ESP32의 타임스탬프를 사용하여 Firebase 실시간 데이터베이스에 데이터 로깅하는 법을 알아보자. 
+
+### 코드 작성
+```cpp
+#include <WiFi.h>
+#include <FirebaseESP32.h>
+
+// 토큰 생성 프로세스 정보 제공
+#include "addons/TokenHelper.h"
+// RTDB 페이로드 출력 정보 및 기타 도움 함수 제공
+#include "addons/RTDBHelper.h"
+
+// Firebase 설정
+#define FIREBASE_HOST "your_firebase_host"  //"https://esp32-light-sensor-49d0d-default-rtdb.firebaseio.com/"
+#define FIREBASE_AUTH "your_firebase_auth"  //"AIzaSyDpwhvYS26vq2UowbTusA502vJucotAPMI"
+#define WIFI_SSID "your_wifi_ssid"
+#define WIFI_PASSWORD "your_wifi_password"
 
 
-## 4. 위 센서값을 그래프 등으로 표현(대시보드)
+// Firebase 객체 정의
+FirebaseData fbdo;
+FirebaseAuth auth;
+FirebaseConfig config;
+bool signupOK = false;
 
+// 데이터베이스 주 경로
+String databasePath = "/room1";
+String sensorPath = "/lightsensor";
+String timePath = "/timestamp";
+
+/// 부모 노드 (현재 시간 정보로 매 루프마다 업데이트)
+String parentPath;
+
+int timestamp;
+FirebaseJson json;
+
+const char* ntpServer = "pool.ntp.org";
+
+// 빛 센서 핀
+int sensorPin = 34;
+
+// 타이머 변수 (새로운 측정 값을 20초마다 전송)
+unsigned long sendDataPrevMillis = 0;
+unsigned long timerDelay = 60000;  //1 minutes
+
+// WiFi 초기화
+void setup_wifi() {
+  delay(10);
+  // Wi-Fi 네트워크에 연결 시작
+  Serial.println();
+  Serial.print("연결 중인 Wi-Fi: ");
+  Serial.println(WIFI_SSID);
+
+  WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
+
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(500);
+    Serial.print(".");
+  }
+
+  Serial.println("");
+  Serial.println("Wi-Fi 연결됨");
+  Serial.println("IP 주소: ");
+  Serial.println(WiFi.localIP());
+}
+// 현재 epoch 시간을 가져오는 함수
+unsigned long getTime() {
+  time_t now;
+  struct tm timeinfo;
+  if (!getLocalTime(&timeinfo)) {
+    //Serial.println("Failed to obtain time");
+    return (0);
+  }
+  time(&now);
+  return now;
+}
+
+void setup() {
+  Serial.begin(115200);
+
+  // WiFi 연결
+  setup_wifi();
+  configTime(0, 0, ntpServer);
+
+  // API 키 할당 (필수)
+  config.api_key = FIREBASE_AUTH;
+
+  // RTDB URL 할당 (필수)
+  config.database_url = FIREBASE_HOST;
+
+  Firebase.reconnectWiFi(true);
+  fbdo.setResponseSize(4096);
+
+  /* 회원 가입 */
+  if (Firebase.signUp(&config, &auth, "", "")) {
+    Serial.println("ok");
+    signupOK = true;
+  } else {
+    Serial.printf("%s\n", config.signer.signupError.message.c_str());
+  }
+
+  // 장기 실행 토큰 생성 작업에 대한 콜백 함수 할당
+  config.token_status_callback = tokenStatusCallback;
+
+  // 토큰 생성 최대 재시도 횟수 할당
+  config.max_token_generation_retry = 5;
+
+  // Firebase 인증 및 설정과 함께 라이브러리 초기화
+  Firebase.begin(&config, &auth);
+}
+
+void loop() {
+
+  // Send new readings to database
+  if (Firebase.ready() && signupOK
+      && (millis() - sendDataPrevMillis > timerDelay
+          || sendDataPrevMillis == 0)) {
+    sendDataPrevMillis = millis();
+
+    // 현재 타임스탬프 가져오기
+    timestamp = getTime();
+    Serial.print("time: ");
+    Serial.println(timestamp);
+
+    parentPath = databasePath + "/" + String(timestamp);
+
+    json.set(sensorPath.c_str(), String(analogRead(sensorPin)));
+    json.set(timePath, String(timestamp));
+    Serial.println("Set json... ");
+    if (Firebase.setJSON(fbdo, parentPath.c_str(), json))
+      Serial.println("ok");
+    else
+      Serial.println(fbdo.errorReason());
+  }
+}
+```
+
+### 결과 확인
+
+* room1 폴더에 20초마다 새로운 노드가 생기는 것을 확인할 수 있다. 
+
+## 4. Firebase 데이터 활용
+EPS32에 시간대별로 저장된 빛 센서의 변화량을 실시간으로 표시해 주는 앱을 만들어 보자. 
+
+### 1단계 - 앱 등록
+1. “ESP32-LIGHT-SENSOR” 프로젝트를 생성하고, 웹 앱 아이콘을 선택하여 앱 설정으로 진입한다. 
+
+![스크린샷 2024-05-16 120741](https://github.com/sookite22/SmartDivice_24/assets/162407612/836c4699-27b6-4056-a7e5-988ecabea8dc)
+
+2.  앱 이름을 정하고 'Register app(앱 등록)' 버튼을 클릭한다. 
+
+![스크린샷 2024-05-16 120946](https://github.com/sookite22/SmartDivice_24/assets/162407612/00d5cdc4-57c0-4aef-97ce-8d51d1709cdc)
+
+3. “Use a <script>tag(<script> 태그 사용)”를 선택하고, 아래에 나타나는 script를 복사해 둔다. 이는 나중에 html 파일 작성 시에 사용한다. 
+
+![스크린샷 2024-05-16 121242](https://github.com/sookite22/SmartDivice_24/assets/162407612/cf1f6774-3fbd-496f-9479-c196a8965a29)
+
+### 코드 작성
+```cpp
+
+```
+
+### 결과 확인
+* 브라우저 창에서 열어주면 ESP32에서 보내서 Firebase에 저장되는 데이터들이 실시간으로 그래프로 그려지는 것을 확인할 수 있다. 
 
 
 # 후기
