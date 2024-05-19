@@ -75,7 +75,8 @@ Firebase _사용자 인증_ , 즉 이메일/비밀번호, 소셜 로그인(Googl
 ### 5단계 - 라이브러리 설치
 1. _“Firebase ESP32 Client by Mobizt”_ 를 검색하고 설치한다. 
 
-![스크린샷 2024-05-16 111004](https://github.com/sookite22/SmartDivice_24/assets/162407612/0c82d596-eb56-4eb6-8d8a-2d6377cd450c)
+![스크린샷 2024-05-19 141610](https://github.com/sookite22/SmartDivice_24/assets/162407612/1c9f6a69-ffe2-4b79-8716-4d7f572ef5a9)
+
 * 가장 최신 버전에서는 에러가 발생하므로 위와 동일한 4.3.10 버전으로 다운로드한다. 
 
 ### 코드 작성
