@@ -417,7 +417,23 @@ void loop() {
 ### 1단계 - Firebase CLI 설치
 _https://firebase.google.com/docs/cli?hl=ko_ 에서 cli 실행 파일을 다운로드한다. C: 드라이브의 영문 폴더에 다운로드한다. 
 
+![스크린샷 2024-05-19 164600](https://github.com/sookite22/SmartDivice_24/assets/162407612/5f7956b7-3842-476a-a7f5-a6237963ffd0)
 
+### 2단계 - Firebase CLI 실행
+다운로드받은 "firebase-tools-instant-win.exe"를 더블 클릭하여 실행한다. 
+
+![스크린샷 2024-05-19 170239](https://github.com/sookite22/SmartDivice_24/assets/162407612/f3b60be8-7b03-406a-8e42-45619fa7411d)
+
+실행하면 Firebase 로그인 메시지가 발생하고 로그인을 할 수 있는 인터넷 브라우저 창이 열린다. 로그인이 완료되면 Firebase 프롬프트를 사용할 수 있다. 
+
+실행 파일을 프로젝트 폴더로 복사하여 실행하거나 아래 명령어를 실행하여 Working Directory를 설정한다. 
+
+![스크린샷 2024-05-19 170404](https://github.com/sookite22/SmartDivice_24/assets/162407612/7e428abf-a248-49f8-bed9-4ec3c40035df)
+① cd: 현재 폴더 확인하거나 지정한 폴더로 이동
+② d: d:\ 드라이브로 이동
+③ mkdir project: 현재 폴더에 project폴더 만들기
+④ cd project: project폴더로 이동
+⑤ cd: 현재 폴더 확인 “d:\project"
 
 # 3. 후기
  
