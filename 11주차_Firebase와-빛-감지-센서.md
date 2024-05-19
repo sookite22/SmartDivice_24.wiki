@@ -411,6 +411,7 @@ void loop() {
 
 ## 2.4-2. Firebase 웹 앱 호스팅
 > Firebase 호스팅은 정적 웹 페이지 또는 앱을 호스팅하기 위한 간편한 방법을 제공한다. Firebase CLI(Command Line Interface)를 사용하여 앱을 배포하고 관리할 수 있으며, SSL 인증서 및 CDN(Content Delivery Network)을 자동으로 제공하여 빠르고 안전한 웹 호스팅 환경을 제공한다. 
+>> 생성해 놓은 index.html은 자신의 PC에서만 실행된다. 이것을 전 세계 어디서나 접속 가능하도록 하려면 호스팅을 해야 한다. 
 
 * Firebase 웹 앱을 어디서나 접속하여 조회할 수 있도록 웹사이트 호스팅을 해 보자. 
 
@@ -458,12 +459,12 @@ Set up automatic builds and deploys with GitHub? (y/N) <엔터>
 ### Firebase 프로젝트에 배포
 1. 챕터 7.4.2.에서 작성한 index.html을 d:\project\public 폴더로 복사한다.
 
-2. "firebase deploy" 명령어를 사용하여 웹 앱 호스팅을 시작한다. 
+2. "firebase deploy" 명령어를 사용하여 웹 앱 호스팅을 시작한다. 그러면 보안이 적용된 Hosting URL을 받을 수 있다. 
 
 (사진 첨부)
 
 ### 결과 확인
-CLI화면에 표시된 Hosting URL을 브라우저에 입력해 주면 세계 어디서나 ESP32에서 보내는 빛 센서 값을 모니터링할 수 있다. 
+CLI화면에 표시된 Hosting URL을 브라우저에 입력하 세계 어디서나 ESP32에서 보내는 빛 센서 값을 모니터링할 수 있다. 
 
 (사진 첨부)
 
