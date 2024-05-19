@@ -426,14 +426,46 @@ _https://firebase.google.com/docs/cli?hl=ko_ 에서 cli 실행 파일을 다운�
 
 실행하면 Firebase 로그인 메시지가 발생하고 로그인을 할 수 있는 인터넷 브라우저 창이 열린다. 로그인이 완료되면 Firebase 프롬프트를 사용할 수 있다. 
 
+### Working Directory 생성 및 이동 
 실행 파일을 프로젝트 폴더로 복사하여 실행하거나 아래 명령어를 실행하여 Working Directory를 설정한다. 
 
 ![스크린샷 2024-05-19 170404](https://github.com/sookite22/SmartDivice_24/assets/162407612/7e428abf-a248-49f8-bed9-4ec3c40035df)
-① cd: 현재 폴더 확인하거나 지정한 폴더로 이동
-② d: d:\ 드라이브로 이동
-③ mkdir project: 현재 폴더에 project폴더 만들기
-④ cd project: project폴더로 이동
-⑤ cd: 현재 폴더 확인 “d:\project"
+
+1. cd: 현재 폴더 확인하거나 지정한 폴더로 이동
+2. d: d:\ 드라이브로 이동
+3. mkdir project: 현재 폴더에 project폴더 만들기
+4. cd project: project폴더로 이동
+5. cd: 현재 폴더 확인 “d:\project"
+
+![스크린샷 2024-05-19 171202](https://github.com/sookite22/SmartDivice_24/assets/162407612/975b5ca1-8803-43fd-988e-e8cf6c5385c1)
+
+"firebase projects:list" 명령어를 실행하여 Firebase 프로젝트 리스트를 확인한다. 
+
+### Firebase 프로젝트 초기화
+"firebase init" 명령어를 실행하여 프로젝트 및 hosting 설정을 진행한다. 
+
+(사진 첨부)
+
+1. “Use an existing project”를 선택한다. 
+2. 화살표 키로 “ESP32-LIGHT-SENSOR”를 선택 후 엔터를 친다. 
+3. 호스팅 설정은 기본값을 사용할 예정이므로 다음 질문에 모두 엔터를 쳐 종료한다. 
+What do you want to use as your public directory? (public) <엔터>
+Configure as a single-page app (rewrite all urls to /index.html)? (y/N) <엔터>
+Set up automatic builds and deploys with GitHub? (y/N) <엔터>
+
+(사진 첨부)
+
+### Firebase 프로젝트에 배포
+1. 챕터 7.4.2.에서 작성한 index.html을 d:\project\public 폴더로 복사한다.
+
+2. "firebase deploy" 명령어를 사용하여 웹 앱 호스팅을 시작한다. 
+
+(사진 첨부)
+
+### 결과 확인
+CLI화면에 표시된 Hosting URL을 브라우저에 입력해 주면 세계 어디서나 ESP32에서 보내는 빛 센서 값을 모니터링할 수 있다. 
+
+(사진 첨부)
 
 # 3. 후기
  
