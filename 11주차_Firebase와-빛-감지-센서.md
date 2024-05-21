@@ -446,7 +446,7 @@ void loop() {
         import { initializeApp } from "firebase/app";
     // 웹 앱의 Firebase 구성
     const firebaseConfig = {
-         apiKey: "AIzaSyC-HJ81RL7SQhMpbg87fYo5BzLpQ2ssZgk",
+         apiKey: "your_API",
          authDomain: "esp32-light-sensor-723cb.firebaseapp.com",
          projectId: "esp32-light-sensor-723cb",
          storageBucket: "esp32-light-sensor-723cb.appspot.com",
