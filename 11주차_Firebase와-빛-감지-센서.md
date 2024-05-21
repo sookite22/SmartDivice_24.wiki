@@ -602,7 +602,7 @@ _https://firebase.google.com/docs/cli?hl=ko_ 에서 cli 실행 파일을 다운�
 ### Firebase 프로젝트 초기화
 "firebase init" 명령어를 실행하여 프로젝트 및 hosting 설정을 진행한다. 
 
-![스크린샷 2024-05-21 184728](https://github.com/sookite22/SmartDivice_24/assets/162407612/fcbf4983-85b6-4624-90ed-686714958c7c)
+![KakaoTalk_20240521_191014461](https://github.com/sookite22/SmartDivice_24/assets/162407612/aec4c87d-0ed0-4db7-8f6d-a82bd0f4d45e)
 
 1. “Use an existing project”를 선택한다. 
 2. 화살표 키로 “ESP32-LIGHT-SENSOR”를 선택 후 엔터를 친다. 
