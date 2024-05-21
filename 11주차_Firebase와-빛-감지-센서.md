@@ -410,6 +410,8 @@ void loop() {
 ![스크린샷 2024-05-16 121242](https://github.com/sookite22/SmartDivice_24/assets/162407612/cf1f6774-3fbd-496f-9479-c196a8965a29)
 
 ### 코드 작성
+메모장이나 기타 편집기에서 HTML, JAVA SCRIPT 코드를 작성한 뒤, index.html로 저장한다. 
+
 ```cpp
 <!DOCTYPE html>
 <html lang="en">
