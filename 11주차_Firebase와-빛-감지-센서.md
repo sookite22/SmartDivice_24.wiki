@@ -564,6 +564,8 @@ void loop() {
 ### 결과 확인
 * 브라우저 창에서 열어주면 ESP32에서 보내서 Firebase에 저장되는 데이터들이 실시간으로 그래프로 그려지는 것을 확인할 수 있다. 
 
+![스크린샷 2024-05-21 184017](https://github.com/sookite22/SmartDivice_24/assets/162407612/91c573d1-6ff4-4686-adf1-2ec0a1aa25b0)
+
 ## 2.4-2. Firebase 웹 앱 호스팅
 > Firebase 호스팅은 정적 웹 페이지 또는 앱을 호스팅하기 위한 간편한 방법을 제공한다. Firebase CLI(Command Line Interface)를 사용하여 앱을 배포하고 관리할 수 있으며, SSL 인증서 및 CDN(Content Delivery Network)을 자동으로 제공하여 빠르고 안전한 웹 호스팅 환경을 제공한다. 
 >> 생성해 놓은 index.html은 자신의 PC에서만 실행된다. 이것을 전 세계 어디서나 접속 가능하도록 하려면 호스팅을 해야 한다. 
