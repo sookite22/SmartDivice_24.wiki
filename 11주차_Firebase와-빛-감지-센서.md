@@ -602,7 +602,7 @@ _https://firebase.google.com/docs/cli?hl=ko_ 에서 cli 실행 파일을 다운�
 ### Firebase 프로젝트 초기화
 "firebase init" 명령어를 실행하여 프로젝트 및 hosting 설정을 진행한다. 
 
-(사진 첨부)
+![스크린샷 2024-05-21 184728](https://github.com/sookite22/SmartDivice_24/assets/162407612/fcbf4983-85b6-4624-90ed-686714958c7c)
 
 1. “Use an existing project”를 선택한다. 
 2. 화살표 키로 “ESP32-LIGHT-SENSOR”를 선택 후 엔터를 친다. 
@@ -611,14 +611,10 @@ What do you want to use as your public directory? (public) <엔터>
 Configure as a single-page app (rewrite all urls to /index.html)? (y/N) <엔터>
 Set up automatic builds and deploys with GitHub? (y/N) <엔터>
 
-(사진 첨부)
-
 ### Firebase 프로젝트에 배포
 1. 챕터 7.4.2.에서 작성한 index.html을 d:\project\public 폴더로 복사한다.
 
 2. "firebase deploy" 명령어를 사용하여 웹 앱 호스팅을 시작한다. 그러면 보안이 적용된 Hosting URL을 받을 수 있다. 
-
-(사진 첨부)
 
 ### 결과 확인
 CLI화면에 표시된 Hosting URL을 브라우저에 입력하면 세계 어디서나 ESP32에서 보내는 빛 센서 값을 모니터링할 수 있다. 
