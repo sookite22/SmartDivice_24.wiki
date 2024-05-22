@@ -142,6 +142,56 @@ void onLedStateChange()  {
 ### 스케치 업로드
 프로그램을 보드에 업로드하려면 “업로드” 버튼을 클릭한다. 
 
+USB 포트를 통해 스케치를 업로드하려면 Create Agent가 필요하다. 
+스케치 탭에 진입했을 때 아래 메시지 창이 뜬다면 Create Agent가 설치되어 있지 않은 것이다. 
+
+![스크린샷 2024-05-22 165419](https://github.com/sookite22/SmartDivice_24/assets/162407612/84430673-e2e7-4b7e-aa95-d8d77db1848d)
+
+“Learn More”를 누르면 download 링크를 확인할 수 있다. 
+
+![스크린샷 2024-05-22 165534](https://github.com/sookite22/SmartDivice_24/assets/162407612/fefcc6a9-4424-4744-891c-312aae86377d)
+
+Create Agent를 다운 받는다. 
+
+그러면 실행이 되는 것을 확인할 수 있다. 
+
+![스크린샷 2024-05-22 170139](https://github.com/sookite22/SmartDivice_24/assets/162407612/061a420f-1cb8-4eff-a8c4-84dfabc6af94)
+
+### 대시 보드 설정
+> 대시 보드는 클라우드를 통해 보드와 상호작용하기 위한 시각적 사용자 인터페이스다. 이는 IoT 프로젝트에 요구 사항 따라 다양한 설정을 할 수 있다. 
+
+Arduino Cloud 홈 페이지에서 “Dashboard” 메뉴를 클릭하여 대시 보드에 액세스할 수 있다. 
+
+![스크린샷 2024-05-22 170337](https://github.com/sookite22/SmartDivice_24/assets/162407612/c0c750ae-11f2-4816-a1b7-e8d63285724f)
+
+### 위젯 추가
+> 위젯은 우리가 만드는 변수의 시각적 표현이다. 
+
+위젯을 만들어 보자.
+
+![스크린샷 2024-05-22 170614](https://github.com/sookite22/SmartDivice_24/assets/162407612/a4ae7e27-162e-44e9-a91b-7a8832158777)
+
+led_state 변수를 제어할 switch 위젯을 선택한다. 위젯의 이름을 정한 후,  “Link Variable” 버튼을 클릭하 디바이스(ESP32)와 변수(led_state)를 선택하여 위젯에 연결한다. 
+![스크린샷 2024-05-22 170755](https://github.com/sookite22/SmartDivice_24/assets/162407612/dfefeda5-8e01-4129-9f82-d7a26f4153a3)
+![스크린샷 2024-05-22 170909](https://github.com/sookite22/SmartDivice_24/assets/162407612/f479dca9-3932-4b0a-824f-a0c93a5b6769)
+
+temperature를 모니터링할 Chart 위젯을 추가한다.  
+
+![스크린샷 2024-05-22 171038](https://github.com/sookite22/SmartDivice_24/assets/162407612/d1abf1b9-6965-4414-9b91-6c2c4f7d509c)
+
+디바이스(ESP32)와 변수(temperature)를 선택하여 연결한다. 
+
+![스크린샷 2024-05-22 171124](https://github.com/sookite22/SmartDivice_24/assets/162407612/b12538b5-a0ba-4d3f-8ce7-168d2c6cbf8c)
+![스크린샷 2024-05-22 171200](https://github.com/sookite22/SmartDivice_24/assets/162407612/e993b732-5f44-4d80-9e54-a58571a4b628)
+
+* 위젯 크기를 수정하거나 스마트폰 어플의 화면도 편집 가능하다. 
+![스크린샷 2024-05-22 171507](https://github.com/sookite22/SmartDivice_24/assets/162407612/878dab28-d368-49e9-b62e-d1446735b762)
+
+### 결과 확인
+
+위젯을 연결하면 실시간으로 온도 값이 업데이트되는 것을 확인할 수 있다. 
+
+
 
 
 
