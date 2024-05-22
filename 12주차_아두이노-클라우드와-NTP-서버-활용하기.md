@@ -12,7 +12,7 @@
 * 준비물 : ESP32, ESP32 확장 실드, DH11 온습도 센서, LED 모듈
 
 ### 회로 연결
-![KakaoTalk_20240522_143711674](https://github.com/sookite22/SmartDivice_24/assets/162407612/dd08978d-4403-4a75-bfdf-15ea825db1ff)
+![KakaoTalk_20240522_150657694](https://github.com/sookite22/SmartDivice_24/assets/162407612/8e2266de-da12-4db9-90ea-9917104b71e7)
 
 ### 아두이노 클라우드 설정
 1. _https://cloud.arduino.cc/_ 에 Sign In 한 후, 오른쪽 상단 메뉴를 통해 Arduino Cloud 사이트로 이동한다. 
