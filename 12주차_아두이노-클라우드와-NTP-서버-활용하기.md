@@ -1,17 +1,20 @@
 # 목차
 * 아두이노 클라우드
+* NTP 서버
 * 실습
   * 아두이노 IOT 클라우드 활용
-  * 
+  * OLED 디스플레이
+    * NTP 서버 활용 
 
 # 아두이노 클라우드란?
 
+# NTP 서버
+
 # 실습
-## 아두이노 IOT 클라우드 활용 - 온도, 습도 데이터를 모니터링하고 LED 제어하기 - OLED 디스플레이에 문자 출력
-### 하드웨어 준비
+## 1. 아두이노 IOT 클라우드 활용 - 온도, 습도 데이터를 모니터링하고 LED 제어하기 - OLED 디스플레이에 문자 출력
+### 회로 연결
 * 준비물 : ESP32, ESP32 확장 실드, DH11 온습도 센서, LED 모듈
 
-### 회로 연결
 ![KakaoTalk_20240522_150657694](https://github.com/sookite22/SmartDivice_24/assets/162407612/8e2266de-da12-4db9-90ea-9917104b71e7)
 
 ### 아두이노 클라우드 설정
@@ -189,11 +192,195 @@ temperature를 모니터링할 Chart 위젯을 추가한다.
 
 ### 결과 확인
 
-위젯을 연결하면 실시간으로 온도 값이 업데이트되는 것을 확인할 수 있다. 
+* 위젯을 연결하면 실시간으로 온도 값이 업데이트되는 것을 확인할 수 있다. 
+
+## 2-1. OLED 디스플레이
+### 회로 연결
+* 준비물 : ESP32, ESP32 확장 실드, OLED 디스플레이
+
+![스크린샷 2024-05-22 173741](https://github.com/sookite22/SmartDivice_24/assets/162407612/7a42c9da-b971-4986-890f-043dd17ec9d8)
+
+### 라이브러리 설치
+"Adafruit_SSD1306" 라이브러리와 "Adafruit_GFX" 라이브러리 두 가지 라이브러리를 설치한다. 
+
+![스크린샷 2024-05-22 173954](https://github.com/sookite22/SmartDivice_24/assets/162407612/d19343bb-26e6-41d3-9f18-76a72349c498)
+![스크린샷 2024-05-22 174120](https://github.com/sookite22/SmartDivice_24/assets/162407612/ee894975-4881-4887-b70d-99611a948517)
+
+### 코드 작성 
+* 먼저 OLED에 문자를 Display되는 것을 확인해 보자. 
+
+```cpp
+#include <Adafruit_GFX.h>
+#include <Adafruit_SSD1306.h>
+
+#define SCREEN_WIDTH 128
+#define SCREEN_HEIGHT 32
+
+Adafruit_SSD1306 display(SCREEN_WIDTH, SCREEN_HEIGHT, &Wire, -1);
+
+void setup() {
+  Serial.begin(9600);
+
+  // OLED 디스플레이 초기화
+  if (!display.begin(SSD1306_SWITCHCAPVCC, 0x3C)) {
+    Serial.println("SSD1306 오류");
+    while (true);
+  }
+
+  // OLED 디스플레이 클리어
+  display.clearDisplay();
+}
+
+void loop() {
+  // "Hello, World!"를 크기가 다른 세 개의 텍스트로 표시
+  display.clearDisplay();
+  
+  // 크기 6의 폰트로 텍스트 표시
+  display.setTextSize(1);
+  display.setTextColor(WHITE);
+  display.setCursor(0, 0);
+  display.println("Hello, World!");
+
+  // 크기 8의 폰트로 텍스트 표시
+  display.setTextSize(2);
+  display.setTextColor(WHITE);
+  display.setCursor(0, 15);
+  display.println("Hello, World");
+
+  display.display();
+  delay(2000);
+}
+```
+
+### 결과 확인
+![KakaoTalk_20240522_175450910](https://github.com/sookite22/SmartDivice_24/assets/162407612/3e1a029d-7fea-4b2f-b657-768d71d839dd)
+
+* OLED에 문자가 Display되는 것을 확인할 수 있다.
+
+## 2-2. NTP 서버 활용 - NTP 서버에서 시간을 가져와 OLED 디스플레이에 표시하는 디지털 시계 만들기
+NTP 정보를 활용하여 ESP32에서 시간 동기화를 수행하거나 시간 기반 작업을 수행할 수 있다. 현재 시간을 NTP서버에서 받아와 OLED에 표시하는 디지털 시계를 구현해 보자. 
+
+### 코드 작성
+```cpp
+#include <WiFi.h>  // WiFi 통신을 위한 라이브러리
+#include <time.h>  // 시간과 관련된 함수를 위한 라이브러리
+
+#include <Adafruit_GFX.h>      // 디스플레이를 위한 그래픽 라이브러리
+#include <Adafruit_SSD1306.h>  // SSD1306 OLED 디스플레이를 위한 라이브러리
+// SSD1306 디스플레이 객체 초기화
+Adafruit_SSD1306 display = Adafruit_SSD1306(128, 32, &Wire, -1);
+
+const char* ssid = "Your_SSID";          // 여기에 사용하는 WiFi 네트워크 이름 (SSID)을 입력하세요
+const char* password = "Your_Password";  // 여기에 사용하는 WiFi 네트워크 비밀번호를 입력하세요
+
+int GMTOffset = 60 * 60 * 9;  // 시간 오프셋 설정, 한국은 UTC/GMT +9입니다.
+int daylightOffset = 0;       // 국가에서 서머타임을 사용하는 경우 오프셋 값을 설정하세요.
+
+const String weekDays[7] = { "Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat" };  // 요일 이름 배열
+
+void setup() {
+  Serial.begin(115200);  // 디버깅을 위한 시리얼 통신 시작
+
+  // SSD1306 디스플레이 초기화
+  if (!display.begin(SSD1306_SWITCHCAPVCC, 0x3C)) {
+    Serial.println(F("SSD1306 초기화 실패"));
+    while (1)
+      ;  // 디스플레이 초기화에 실패하면 프로그램 실행 중지
+  }
+
+  delay(2000);                  // 2초 동안 대기
+  display.clearDisplay();       // 디스플레이 지우기
+  display.setTextSize(1);       // 텍스트 크기를 1로 설정
+  display.setCursor(0, 0);      // 커서 위치를 디스플레이 왼쪽 위 모서리로 설정
+  display.setTextColor(WHITE);  // 텍스트 색상을 흰색으로 설정
+
+  WiFi.begin(ssid, password);  // 제공된 SSID와 비밀번호를 사용하여 WiFi 네트워크에 연결
+  while (WiFi.status() != WL_CONNECTED) {
+    delay(1000);
+    Serial.println("Connecting...");
+  }
+
+  Serial.println("Connected to Wi-Fi!");
+  // 시간 설정을 위한 NTP 서버 설정
+  configTime(GMTOffset, daylightOffset, "pool.ntp.org", "time.nist.gov");
+}
 
 
+void loop() {
 
+  // 현재 시간 가져오기
+  time_t rawtime = time(nullptr);
+  struct tm* timeinfo = localtime(&rawtime);
 
+  // 시리얼 모니터에 날짜 출력
+  Serial.print(timeinfo->tm_mday);
+  Serial.print("/");
+  Serial.print(timeinfo->tm_mon + 1);
+  Serial.print("/");
+  Serial.print(timeinfo->tm_year + 1900);
+
+  Serial.print(" ");
+
+  // 시리얼 모니터에 시간 출력
+  Serial.print("Time: ");
+  Serial.print(timeinfo->tm_hour);
+  Serial.print(":");
+  Serial.print(timeinfo->tm_min);
+  Serial.print(":");
+  Serial.println(timeinfo->tm_sec);
+
+  // OLED 디스플레이 초기화
+  display.clearDisplay();
+  display.setTextSize(3);
+  display.setTextColor(WHITE);
+  display.setCursor(0, 0);
+
+  // 시간 출력
+  if (timeinfo->tm_hour < 10)
+    display.print("0");
+  display.print(timeinfo->tm_hour);
+
+  display.print(":");
+
+  if (timeinfo->tm_min < 10)
+    display.print("0");
+  display.print(timeinfo->tm_min);
+
+  display.print(":");
+
+  // 초 출력
+  display.setTextSize(2);
+  display.setCursor(102, 5);
+
+  if (timeinfo->tm_sec < 10)
+    display.print("0");
+  display.print(timeinfo->tm_sec);
+
+  // 날짜 출력
+  display.setTextSize(1);
+  display.setCursor(0, 25);
+  display.print(timeinfo->tm_mday);
+  display.print("/");
+  display.print(timeinfo->tm_mon + 1);
+  display.print("/");
+  display.print(timeinfo->tm_year + 1900);
+
+  display.print(" ");
+  display.print(weekDays[timeinfo->tm_wday]);
+
+  // 디스플레이에 표시
+  display.display();
+
+  delay(1000);
+}
+```
+
+### 결과 확인
+
+* 상단에 시간을 표시하고 하단에 날짜와 요일을 표시하는 시계로 동작하는 것을 확인할 수 있다. 
+
+# 후기
+ 
 
 
 
