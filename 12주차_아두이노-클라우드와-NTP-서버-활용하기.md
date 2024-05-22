@@ -60,6 +60,87 @@
 
 2. 네트워크 이름, 네트워크 암호 및 “Security Key”를 입력한 후, 완료되면 “저장”을 클릭한다. 
 
+![스크린샷 2024-05-22 151821](https://github.com/sookite22/SmartDivice_24/assets/162407612/49cc851d-b777-4554-bd92-fc74f5ff4f0c)
+
+### 보드 프로그래밍
+* “Sketch” 탭에서는 자동으로 생성된 스케치 파일을 볼 수 있다. 
+
+![스크린샷 2024-05-22 152151](https://github.com/sookite22/SmartDivice_24/assets/162407612/d445afa6-2b34-4393-a0a2-515fbf5bd9a5)
+
+> 일반적인 “.ino” 파일과 구조가 같다. 그러나 네트워크 및 클라우드에 연결하기 위한 몇 가지 추가 코드가 존재한다. 예를 들어, 읽기 권한을 가진 클라우드 변수를 사용하여 저장하는 코드이다. 스케치가 업로드되면 일반 스케치로 작동하지만 동시에 클라우드 변수도 업데이트된다. 또한, 읽기 및 쓰기 권한이 활성화된 변수를 생성하면 스케치 파일 하단에 함수도 생성된다. 이는 이 변수가 변경될 때마다 실행되는 함수이다. 계속 실행돼야 하는 코드는 기존 아두이노 코드와 같이 loop() 함수에 작성하면 된다. 
+
+### 코드 작성
+```cpp
+#include "thingProperties.h"
+#include "DHT.h"
+
+int led_pin = 23;
+int dh11_pin = 13;
+
+DHT dht(dh11_pin, DHT11);
+
+void setup() {
+  pinMode(led_pin, OUTPUT);
+  dht.begin();
+  // Initialize serial and wait for port to open:
+  Serial.begin(9600);
+  // This delay gives the chance to wait for a Serial Monitor without blocking if none is found
+  delay(1500);
+
+  // Defined in thingProperties.h
+  initProperties();
+
+  // Connect to Arduino IoT Cloud
+  ArduinoCloud.begin(ArduinoIoTPreferredConnection);
+
+  /*
+     The following function allows you to obtain more information
+     related to the state of network and IoT Cloud connection and errors
+     the higher number the more granular information you’ll get.
+     The default is 0 (only errors).
+     Maximum is 4
+  */
+  setDebugMessageLevel(2);
+  ArduinoCloud.printDebugInfo();
+}
+
+void loop() {
+  ArduinoCloud.update();
+  // Your code here
+  // Read temperature as Celsius (the default)
+  temperature = dht.readTemperature();
+
+  // Check if any reads failed and exit early (to try again).
+  if (isnan(temperature)) {
+    Serial.println(F("Failed to read from DHT sensor!"));
+    return;
+  }
+  
+  Serial.print(F("Temperature: "));
+  Serial.println(temperature);
+  
+  delay(1000);
+}
+
+/*
+  Since LedState is READ_WRITE variable, onLedStateChange() is
+  executed every time a new value is received from IoT Cloud.
+*/
+void onLedStateChange()  {
+  // Add your code here to act upon LedState change
+  Serial.print("LED state is changed : ");
+  Serial.println(led_state);
+  if (led_state) {
+    digitalWrite(led_pin, HIGH);
+  }
+  else {
+    digitalWrite(led_pin, LOW);
+  }
+}
+```
+
+### 스케치 업로드
+프로그램을 보드에 업로드하려면 “업로드” 버튼을 클릭한다. 
 
 
 
