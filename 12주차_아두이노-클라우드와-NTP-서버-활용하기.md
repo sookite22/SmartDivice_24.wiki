@@ -1,0 +1,68 @@
+# 목차
+* 아두이노 클라우드
+* 실습
+  * 아두이노 IOT 클라우드 활용
+  * 
+
+# 아두이노 클라우드란?
+
+# 실습
+## 아두이노 IOT 클라우드 활용 - 온도, 습도 데이터를 모니터링하고 LED 제어하기 - OLED 디스플레이에 문자 출력
+### 하드웨어 준비
+* 준비물 : ESP32, ESP32 확장 실드, DH11 온습도 센서, LED 모듈
+
+### 회로 연결
+![KakaoTalk_20240522_143711674](https://github.com/sookite22/SmartDivice_24/assets/162407612/dd08978d-4403-4a75-bfdf-15ea825db1ff)
+
+### 아두이노 클라우드 설정
+1. _https://cloud.arduino.cc/_ 에 Sign In 한 후, 오른쪽 상단 메뉴를 통해 Arduino Cloud 사이트로 이동한다. 
+
+![스크린샷 2024-05-22 143933](https://github.com/sookite22/SmartDivice_24/assets/162407612/d2dd1558-9824-4e64-8bcd-cf3c1998ac54)
+![스크린샷 2024-05-22 144259](https://github.com/sookite22/SmartDivice_24/assets/162407612/941aff29-83b2-41fc-a963-1b7085435033)
+
+2. Thing tab에서 “CREATE THING” 버튼을 클릭한다. 
+
+![스크린샷 2024-05-22 144501](https://github.com/sookite22/SmartDivice_24/assets/162407612/c4f1d728-7033-4828-bd51-e4d505f2f04e)
+
+3. 프로젝트의 이름을 입력하고 “ADD VARIABLE” 버튼을 클릭한다. 
+
+![스크린샷 2024-05-22 144648](https://github.com/sookite22/SmartDivice_24/assets/162407612/9bcd2703-0bfd-49bd-a65c-c14d3538f76b)
+
+4. LED 상태를 제어하기 위한 led_state 변수를 추가한다. 
+
+![스크린샷 2024-05-22 144907](https://github.com/sookite22/SmartDivice_24/assets/162407612/1c0e7a1d-4768-4ec7-8a62-6533136ff8c2)
+
+5. LED 상태를 제어하기 위한 led_state 변수를 추가한다. 
+
+![스크린샷 2024-05-22 145109](https://github.com/sookite22/SmartDivice_24/assets/162407612/3208ec61-e2b2-4324-aaab-c445a8512770)
+
+### 장치 설정
+1. “Associated Device” 섹션에서 “Select Device” 버튼을 클릭한다.
+
+![스크린샷 2024-05-22 145221](https://github.com/sookite22/SmartDivice_24/assets/162407612/8c1970a8-e78a-4206-b838-5650a106bb6d)
+
+2. “SET UP NEW DEVICE”를 선택한 뒤, “Set up a 3rd Party device”를 클릭한다. 
+
+![스크린샷 2024-05-22 145314](https://github.com/sookite22/SmartDivice_24/assets/162407612/e9d5d061-46de-4399-91d2-7c77a31a62ba)
+
+3. ESP32를 선택하고 드롭다운 메뉴에서 “DOIT ESP32 DEVKIT V1”을 선택한 후, Device의 이름을 정하고 다음으로 진행한다. 
+
+![스크린샷 2024-05-22 145428](https://github.com/sookite22/SmartDivice_24/assets/162407612/5d0de9e8-8726-4e8c-98ff-63fffd761786)
+
+4. “Device ID”와 “Security Key”를 받게 된다. “Security Key”는 이 화면에서만 조회할 수 있으므로 반드시 메모해두어야 한다. 
+
+![스크린샷 2024-05-22 145805(1)](https://github.com/sookite22/SmartDivice_24/assets/162407612/3077e864-568f-4196-b489-33063bfaa33b)
+
+### 네트워크 설정
+1. Network” 섹션에서 “Configure”버튼을 클릭한다. 
+
+![스크린샷 2024-05-22 150301](https://github.com/sookite22/SmartDivice_24/assets/162407612/792bf249-5f13-4120-87a1-e256811adab6)
+
+2. 네트워크 이름, 네트워크 암호 및 “Security Key”를 입력한 후, 완료되면 “저장”을 클릭한다. 
+
+
+
+
+
+
+
