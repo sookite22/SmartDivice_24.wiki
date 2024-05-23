@@ -434,11 +434,10 @@ void loop() {
 ```
 
 ### 결과 확인
+![KakaoTalk_20240523_124754352](https://github.com/sookite22/SmartDivice_24/assets/162407612/40c0f96d-dda4-4d9a-b076-d05c6f779813)
 
 * 상단에 시간을 표시하고 하단에 날짜와 요일을 표시하는 시계로 동작하는 것을 확인할 수 있다. 
 
 # 후기
- 
-
 
 
