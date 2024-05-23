@@ -59,12 +59,12 @@ NTP는 단순히 시간을 설정하는 것이 아니라 시간이 조금씩 조
 >> NTP 서버는 네트워크 상의 컴퓨터들이 정확하고 일관된 시간을 유지할 수 있도록 하는 중요한 역할을 한다. 이를 통해 시간에 민감한 많은 시스템들이 신뢰성 있게 동작할 수 있게 되었다. 
 
 #### 주요 NTP 서버 예시
-* 'pool.ntp.org': 전 세계적으로 분산된 NTP 서버 풀. 각 지역에 따라 여러 서버로 구성되며, 사용자가 가장 가까운 서버와 자동으로 동기화된다. 
-* NIST (National Institute of Standards and Technology) ('time.nist.gov'): 미국 국립표준기술연구소(NIST)에서 운영하는 서버. 
-* Microsoft NTP ('time.windows.com') : 마이크로소프트에서 제공하는 NTP 서버. 
-* US Naval Observatory(USNO) ('tick.usno.navy.mil'): 미국 해군 천문대에서 운영하는 NTP 서버. 정확한 원자 시계 시간 정보를 제공한다. 
-* Google NTP ('time.google.com'): 구글의 NTP 서버. 전 세계적으로 사용된다. 
-* Apple NTP ('time.apple.com'): Apple의 NTP 서버. 주로 Apple 장치와의 동기화에 사용된다. 
+* __'pool.ntp.org':__ 전 세계적으로 분산된 NTP 서버 풀. 각 지역에 따라 여러 서버로 구성되며, 사용자가 가장 가까운 서버와 자동으로 동기화된다. 
+* __NIST (National Institute of Standards and Technology) ('time.nist.gov'):__ 미국 국립표준기술연구소(NIST)에서 운영하는 서버. 
+* __Microsoft NTP ('time.windows.com'):__ 마이크로소프트에서 제공하는 NTP 서버. 
+* __US Naval Observatory(USNO) ('tick.usno.navy.mil'):__ 미국 해군 천문대에서 운영하는 NTP 서버. 정확한 원자 시계 시간 정보를 제공한다. 
+* __Google NTP ('time.google.com'):__ 구글의 NTP 서버. 전 세계적으로 사용된다. 
+* __Apple NTP ('time.apple.com'):__ Apple의 NTP 서버. 주로 Apple 장치와의 동기화에 사용된다. 
 
 # 3. 실습
 ## 1. 아두이노 IOT 클라우드 활용 - 온도, 습도 데이터를 모니터링하고 LED 제어하기
