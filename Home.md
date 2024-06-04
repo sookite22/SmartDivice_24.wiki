@@ -13,4 +13,4 @@
 * [10주차_통신 프로토콜 MQTT](https://github.com/sookite22/SmartDivice_24/wiki/10%EC%A3%BC%EC%B0%A8_%ED%86%B5%EC%8B%A0-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C-MQTT)
 * [11주차_Firebase와 빛 감지 센서](https://github.com/sookite22/SmartDivice_24/wiki/11%EC%A3%BC%EC%B0%A8_Firebase%EC%99%80-%EB%B9%9B-%EA%B0%90%EC%A7%80-%EC%84%BC%EC%84%9C)
 * [12주차_아두이노 클라우드와 NTP 서버 활용](https://github.com/sookite22/SmartDivice_24/wiki/12%EC%A3%BC%EC%B0%A8_%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EC%99%80-NTP-%EC%84%9C%EB%B2%84-%ED%99%9C%EC%9A%A9)
-* [13주차_공공 데이터 활용]()
+* [13주차_공공 데이터 활용](https://github.com/sookite22/SmartDivice_24/wiki/13%EC%A3%BC%EC%B0%A8_%EA%B3%B5%EA%B3%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%99%9C%EC%9A%A9)
