@@ -17,3 +17,5 @@
 * [13주차_공공 데이터 활용](https://github.com/sookite22/SmartDivice_24/wiki/13%EC%A3%BC%EC%B0%A8_%EA%B3%B5%EA%B3%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%99%9C%EC%9A%A9)
 * [14주차_카카오톡으로 토양 센서 값 전송하기](https://github.com/sookite22/SmartDivice_24/wiki/14%EC%A3%BC%EC%B0%A8_%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1%EC%9C%BC%EB%A1%9C-%ED%86%A0%EC%96%91-%EC%84%BC%EC%84%9C-%EA%B0%92-%EC%A0%84%EC%86%A1%ED%95%98%EA%B8%B0)
 * [15주차_AWS]
+
+### Fin
