@@ -17,8 +17,6 @@
 
 ![스크린샷 2024-06-11 024353](https://github.com/sookite22/SmartDivice_24/assets/162407612/5802350f-c2f6-4fd5-8b54-228988035f81)
 
-![image](https://github.com/sookite22/SmartDivice_24/assets/162407612/4430ab45-3709-4090-a7bb-9774b4f152c9)
-
 1. __물리 계층 (Physical Layer):__ 
 물리적 매체를 통해 데이터를 전송한다. 전기적 신호, 광 신호, 라디오 신호 등 물리적 신호로 데이터를 전송하는 방식을 정의한다. 
 2. __데이터 링크 계층 (Data Link Layer):__ 
