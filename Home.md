@@ -10,6 +10,7 @@
 ### Mid
 
 * [8주차_유동 IP와 자가 서버 구축_웹 서버(3)](https://github.com/sookite22/SmartDivice_24/wiki/8%EC%A3%BC%EC%B0%A8_%EC%9C%A0%EB%8F%99-IP%EC%99%80-%EC%9E%90%EA%B0%80-%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%B6%95_%EC%9B%B9-%EC%84%9C%EB%B2%84(3))
+* [9주차_(온라인 보강)]
 * [10주차_통신 프로토콜 MQTT](https://github.com/sookite22/SmartDivice_24/wiki/10%EC%A3%BC%EC%B0%A8_%ED%86%B5%EC%8B%A0-%ED%94%84%EB%A1%9C%ED%86%A0%EC%BD%9C-MQTT)
 * [11주차_Firebase와 빛 감지 센서](https://github.com/sookite22/SmartDivice_24/wiki/11%EC%A3%BC%EC%B0%A8_Firebase%EC%99%80-%EB%B9%9B-%EA%B0%90%EC%A7%80-%EC%84%BC%EC%84%9C)
 * [12주차_아두이노 클라우드와 NTP 서버 활용](https://github.com/sookite22/SmartDivice_24/wiki/12%EC%A3%BC%EC%B0%A8_%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EC%99%80-NTP-%EC%84%9C%EB%B2%84-%ED%99%9C%EC%9A%A9)
