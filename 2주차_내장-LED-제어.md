@@ -10,8 +10,9 @@
 
 # 1. 아두이노 IDE 설치
 ### 1단계
-- 아두이노 IDE 2.0 이상의 버전을 사용할 것이다. 
-- 아두이노 링크 https://www.arduino.cc/en/software 에 접속하여 __Arduino IDE__ 를 설치한다. 
+- 본 강의에서는 아두이노 IDE 2.0 이상의 버전을 사용할 것이다. 
+
+아두이노 링크 https://www.arduino.cc/en/software 에 접속하여 __Arduino IDE__ 를 설치한다. 
 
 ![스크린샷 2024-03-18 154448](https://github.com/soomal22/SmartDivice_24/assets/162407612/c1af52cb-df86-4b1f-acc2-c84dcaf4b7c8)
 
@@ -49,7 +50,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 # 3. 실습 - 내장 LED 점멸
 ## 예제 코드 입력
 ### 1단계 
-- esp32를 PC와 연결한 후 확인한다. 
+esp32를 PC와 연결한 후 확인한다. 
 
 ![KakaoTalk_20240318_165100132](https://github.com/soomal22/SmartDivice_24/assets/162407612/f14eaf26-5945-4f8b-a6c0-c559ff71e812)
 ----------------------------------------
@@ -62,7 +63,7 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ![스크린샷 2024-03-19 190316](https://github.com/sookite22/SmartDivice_24/assets/162407612/6bbfac49-d8e3-4b43-bc46-1940c5c26785)
 
-- 무엇이 어떤 포트인지 알 수 있다. 
+- 무엇이 어떤 포트인지 확인할 수 있다. 
 ----------------------------------------
 ### 3단계 
 - 예제 코드 입력
@@ -75,12 +76,12 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 - 예제 코드가 자동으로 입력된다. 
 --------------------------------------
 ### 4단계
-- 보드를 선택한다. 
+보드를 선택한다. 
 
 ![스크린샷 2024-03-19 192502](https://github.com/sookite22/SmartDivice_24/assets/162407612/a379d25c-9345-4268-817c-27cb7f2b1ffb)
 --------------------------------------
 ### 5단계
-- -> 버튼을 클릭하여 실행한다. 
+-> 버튼을 클릭하여 실행한다. 
 
 ![스크린샷 2024-03-19 185602](https://github.com/sookite22/SmartDivice_24/assets/162407612/23fa0f9d-ce74-468d-98d8-f6f1b632be6f)
 
@@ -90,10 +91,10 @@ https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vc
 
 ## 오류 해결 과정
 ### 문제: 
-- LED_BUILIN 정의가 안되어있어 오류가 발생하였다. 
+LED_BUILIN 정의가 안되어있어 오류가 발생하였다. 
 ![스크린샷 2024-03-19 185855](https://github.com/sookite22/SmartDivice_24/assets/162407612/1fd9cd59-3ba5-4307-8476-ac8dcff39d80)
  
-- 방법은 생각보다 간단했다. 수동으로 다시 정의를 해주면 해결된다. 
+방법은 생각보다 간단했다. 다음과 같이 수동으로 다시 정의를 해주면 해결된다. 
 
 ![스크린샷 2024-03-19 190813](https://github.com/sookite22/SmartDivice_24/assets/162407612/3b5400b9-14a7-49ce-8bdc-b23f42d51385)
 > int LED_BUILTIN = 2;
