@@ -53,7 +53,22 @@
 ![스크린샷 2024-03-25 181705](https://github.com/sookite22/SmartDivice_24/assets/162407612/755de3fa-a53a-4400-932d-a4e06d1b9aca)
 
 ### 코드 입력
-![스크린샷 2024-03-25 175824](https://github.com/sookite22/SmartDivice_24/assets/162407612/5e910b90-f8e6-43d3-b746-cf2769521ff3)
+```cpp
+const int ledPin = 4;
+// setup 함수는 리셋을 누르거나 보드에 전원을 공급할 때 한 번 실행
+
+void setup(){
+  pinMode(ledPin, OUTPUT); // ledPin을 출력으로 설정
+}
+
+// loop 함수는 전원이 꺼질 때까지 계속 실행
+void loop(){
+  digitalWrite(ledPin, HIGH);
+  delay(1000); // 1초 기다리기
+  digitalWrite(ledPin, LOW);
+  delay(1000);
+}
+```
 
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/2d0da442-d629-47fa-83d6-2ad8bd7fdfb5
@@ -64,7 +79,30 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/2d0da442-d629-47fa-
 ![스크린샷 2024-03-25 181705](https://github.com/sookite22/SmartDivice_24/assets/162407612/755de3fa-a53a-4400-932d-a4e06d1b9aca)
 
 ### 코드 입력
-![스크린샷 2024-03-25 175922](https://github.com/sookite22/SmartDivice_24/assets/162407612/8dc0f4a3-4dff-44d4-9636-a2dd8be47e2d)
+```cpp
+// LED 핀 번호
+const int ledPin = 4; // 4는 GPIO4에 해당
+
+void setup()P
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop(){
+  // LED 밝기 증가
+  for(int i = 0; i <= 255; i++){
+    // PWM으로 LED 밝기 변경
+    analogWrite(ledPin, i);
+    delay(15);
+  }
+
+  // LED 밝기 감소
+  for(int i = 255; i >= 0; i--){
+    // PWM으로 LED 밝기 변경
+    analogWrite(ledPin, i);
+    delay(15);
+  }
+}
+```
 
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/04556d7b-001e-49b3-84ed-ed9aae435fac
@@ -75,7 +113,31 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/04556d7b-001e-49b3-
 ![스크린샷 2024-03-25 181832](https://github.com/sookite22/SmartDivice_24/assets/162407612/2abd9121-e0aa-4107-aa0d-a33d699381ab)
 
 ### 코드 입력
-![스크린샷 2024-03-25 180550](https://github.com/sookite22/SmartDivice_24/assets/162407612/824ab430-97ea-4310-8dd1-a8ed83b2e748)
+```cpp
+const int buttonPin = 33; // 버튼 핀 번호
+const int ledPin = 4; // LED 핀 번호
+int buttonstate = 0; // 버튼 상태를 읽기 위한 변수
+
+void setup(){
+  // LED 핀을 출력으로 초기화
+  pinMode(ledPin, OUTPUT);
+  // 푸시버튼 핀을 입력으로 초기화
+  pinMode(buttonPin, INPUT);
+}
+
+void loop(){
+  // 버튼 상태 읽기
+  buttonState = digitalRead(buttonPin);
+  // 버튼이 눌렸는지 확인. 그렇다면 buttonState는 LOW이다. 
+  if(buttonState == LOW){
+    // LED 켜기
+    digitalWrite(ledPin, HIGH);
+  } else {
+    // LED 끄기 
+    digitalWrite(ledPin, LOW);
+  }
+}
+```
 
 ### 결과
 https://github.com/sookite22/SmartDivice_24/assets/162407612/93066a70-d2a9-4973-8e83-1f4b5a7e9109
@@ -86,7 +148,26 @@ https://github.com/sookite22/SmartDivice_24/assets/162407612/93066a70-d2a9-4973-
 ![스크린샷 2024-03-25 182137](https://github.com/sookite22/SmartDivice_24/assets/162407612/ba2d4acd-e7d2-41ed-b48e-2cd9d23e0752)
 
 ### 코드 입력
-![스크린샷 2024-03-25 181137](https://github.com/sookite22/SmartDivice_24/assets/162407612/ec377753-0c50-4ad6-9877-1c526183d8f0)
+```cpp
+// 가변 저항 모듈은 GPIO 34(아날로그 ADC1_CH6에 연결
+const int potPin = 34;
+// LED 모듈은 GPIO 4에 연결
+const int ledPin = 4; 
+// 가변 저항 값을 저장하기 위한 변수
+int potValue = 0;
+
+void setup(){
+  pinMode(potPin, INPUT);
+  pinMode(ledPin, OUTPUT);
+}
+
+void loop(){
+  // 가변 저항 값을 읽음
+  potValue = analogRead(potPin);
+  analogWrite(ledPin, map(potValue, 0, 4095, 0, 255));
+  delay(500);
+}
+```
 
 * 아날로그 입력은 0~4095 값을 리턴한다. 
 * 그러므로 potPin 변수는 0~4095 값을 가지게 된다. 
