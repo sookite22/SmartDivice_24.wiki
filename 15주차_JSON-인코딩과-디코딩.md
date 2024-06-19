@@ -387,8 +387,10 @@ bool update_access_token() {
 * 쉬운 확인을 위하여 아래와 같이 변경해준다. 
 
 ```cpp
-#define MsgSendInterval 10  // 10 초 간격으로 전송
-long timeout = 10;          // 시간을 초로 나타냄
+#define MsgSendInterval 3600 // 60 * 60 초, 즉 한 시간 간격으로 전송
+long timeout = 10;  // 시간을 초로 나타냄 // 쉬운 확인을 위해 10초 간격으로 변경
+int sensorValue = 0;
+int sensorPin = 34; // 토양 습도 센서 핀
 ```
 
 ### 결과 확인
