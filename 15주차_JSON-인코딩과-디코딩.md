@@ -384,16 +384,9 @@ bool update_access_token() {
 }
 ```
 
-* 쉬운 확인을 위하여 아래와 같이 변경해준다. 
-
-```cpp
-#define MsgSendInterval 3600 // 60 * 60 초, 즉 한 시간 간격으로 전송
-long timeout = 10;  // 시간을 초로 나타냄 // 쉬운 확인을 위해 10초 간격으로 변경
-int sensorValue = 0;
-int sensorPin = 34; // 토양 습도 센서 핀
-```
-
 ### 결과 확인
+![KakaoTalk_20240619_140601944](https://github.com/sookite22/SmartDivice_24/assets/162407612/661153ee-10f2-42fb-b3b7-4a324041c551)
+
 수정된 코드로도 14주차 실습 결과와 동일하게 토양 센서 값이 일정한 시간 간격으로 카카오톡 메세지로 전송되는 것을 확인할 수 있다. 
 
 # 후기
