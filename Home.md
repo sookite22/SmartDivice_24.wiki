@@ -16,6 +16,6 @@
 * [12주차_아두이노 클라우드와 NTP 서버 활용](https://github.com/sookite22/SmartDivice_24/wiki/12%EC%A3%BC%EC%B0%A8_%EC%95%84%EB%91%90%EC%9D%B4%EB%85%B8-%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C%EC%99%80-NTP-%EC%84%9C%EB%B2%84-%ED%99%9C%EC%9A%A9)
 * [13주차_공공 데이터 활용](https://github.com/sookite22/SmartDivice_24/wiki/13%EC%A3%BC%EC%B0%A8_%EA%B3%B5%EA%B3%B5-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%99%9C%EC%9A%A9)
 * [14주차_카카오톡으로 토양 센서 값 전송하기](https://github.com/sookite22/SmartDivice_24/wiki/14%EC%A3%BC%EC%B0%A8_%EC%B9%B4%EC%B9%B4%EC%98%A4%ED%86%A1%EC%9C%BC%EB%A1%9C-%ED%86%A0%EC%96%91-%EC%84%BC%EC%84%9C-%EA%B0%92-%EC%A0%84%EC%86%A1%ED%95%98%EA%B8%B0)
-* [15주차_AWS]
+* [15주차_JSON 인코딩과 디코딩]()
 
 ### Fin
