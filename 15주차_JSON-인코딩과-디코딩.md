@@ -13,11 +13,11 @@
 * __언어 독립적:__ 많은 프로그래밍 언어에서 JSON을 사용하여 데이터를 쉽게 파싱하고 생성할 수 있다. 
 * __구조적:__ 키-값 쌍으로 데이터를 구성한다. 
 
-# 3. 실습
+# 2. 실습
 네트워크 전송 시 사용하는 JSON 데이터의 길이가 길어지거나, 사용할 키 값의 종류가 많아지면 코드가 복잡해지고 가독성이 떨어진다. 이런 경우 ArduinoJson 라이브러리를 활용하면 좋다. 
 14주차 실습 코드 중, Access token을 요청하는 코드를 Json Library를 활용하도록 수정해 보자.
 
-## 3.1. JSON 디코딩(Decoding)
+## 2.1. JSON 디코딩(Decoding)
 ### "Arduinojson by Benoit Blanchon" 설치
 아마 이전 실습에서 이미 설치를 했을 것이다. 
 
@@ -97,7 +97,7 @@ void loop() {
 
 JSON 문자열의 데이터를 파싱하여 각각의 값으로 출력된 것을 확인할 수 있다. 
 
-## 3.2. JSON 인코딩(Encoding)
+## 2.2. JSON 인코딩(Encoding)
 https://arduinojson.org/v6/assistant/#/ 에서 필요한 버퍼 크기를 계산한다. 
 
 ![스크린샷 2024-06-19 122044](https://github.com/sookite22/SmartDivice_24/assets/162407612/f9eca3c4-6cef-444c-bb88-a9d3f014d344)
@@ -176,7 +176,7 @@ void loop() {
 
 주어진 data를 JSON 문자열로 출력한다. 줄바꿈 없는 양식이나 줄바꿈 있는 양식을 선택하여 출력할 수 있다. 
 
-## 3.3. 14주차 실습 코드 수정
+## 2.3. 14주차 실습 코드 수정
 ```cpp
 #include <WiFi.h>
 #include <HTTPClient.h>
@@ -384,5 +384,5 @@ bool update_access_token() {
 
 수정된 코드로도 14주차 실습 결과와 동일하게 토양 센서 값이 일정한 시간 간격으로 카카오톡 메세지로 전송되는 것을 확인할 수 있다. 
 
-# 후기
+# 3. 후기
  JSON을 통해 인코딩과 디코딩을 적절히 적용해보고 이해할 수 있게 된 중요한 실습 내용 중 하나였던 것 같다. 
