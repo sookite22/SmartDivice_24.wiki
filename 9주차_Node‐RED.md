@@ -1,7 +1,24 @@
 # 목차
 * Node-RED
 * 실습
-  * 
+  * Node-RED 설치
 
 # Node-RED란?
 > 시각적 프로그래밍을 통해 IoT, 웹 서비스, 데이터베이스 등의 다양한 시스템을 연결하고 자동화할 수 있는 플로우 기반의 프로그래밍 도구이다. IBM에 의해 개발되었고, 오픈 소스 프로젝트로 유지 관리되고 있다. 
+
+
+# 실습
+## Node-RED 설치
+프롬포트 창에 다음과 같이 입력하여 Node-RED를 설치한다. 
+그러기 위해서는 먼저 Node.js를 다운 받아야 한다. 
+
+![스크린샷 2024-06-23 041310](https://github.com/sookite22/SmartDivice_24/assets/162407612/f5517438-86bb-445d-a0eb-2710d42ea0b8)
+![스크린샷 2024-06-23 041342](https://github.com/sookite22/SmartDivice_24/assets/162407612/c8dd2758-862e-48c7-950d-2cbc20358da8)
+
+* "Started flows"가 나타나면 성공이다. 
+
+브라우저 주소창에 "http://localhost:1880"를 입력한다. Node-RED는 1880 포트를 사용한다. 
+
+그러면 다음과 같이 Node-RED 환경이 나타난다. 
+
+![스크린샷 2024-06-23 042004](https://github.com/sookite22/SmartDivice_24/assets/162407612/4ec8fd64-b2e7-4f0a-b599-a48f2604a3a8)
