@@ -6,18 +6,19 @@
 # Node-RED란?
 > 시각적 프로그래밍을 통해 IoT, 웹 서비스, 데이터베이스 등의 다양한 시스템을 연결하고 자동화할 수 있는 플로우 기반의 프로그래밍 도구이다. IBM에 의해 개발되었고, 오픈 소스 프로젝트로 유지 관리되고 있다. 
 
-
 # 실습
 ## Node-RED 설치 
 1. Node-RED를 설치하기 위해서는 먼저 https://nodejs.org/en 에서 __Node.js__ 를 다운 받고 설치해야 한다. 
 
 ![스크린샷 2024-06-24 161159](https://github.com/sookite22/SmartDivice_24/assets/162407612/e2aabb62-0696-4cc5-876a-b7b8708c6ef4)
 
-2. 다음과 같이 프롬포트 창에 다음과 같이 입력하여 Node-RED를 설치한다.
+2. 프롬포트 창에 다음과 같이 입력하여 Node-RED를 설치한다.
 
 ```bash
 node -v // node.js 버전 확인
-
+npm install -g --unsafe-perm node-red // node-red 설치
+npm install node-red-dashboard // 대쉬보드 설치
+node-red // node-red 실행
 ```
 
 ![스크린샷 2024-06-23 041310](https://github.com/sookite22/SmartDivice_24/assets/162407612/f5517438-86bb-445d-a0eb-2710d42ea0b8)
