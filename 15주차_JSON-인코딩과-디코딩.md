@@ -66,7 +66,7 @@ void setup() {
   })rawliteral";
   Serial.println(json);
   // Deserialize the JSON document
-  DeserializationError error = deserializeJson(doc, json);
+  DeserializationError error = deserializeJson(doc, json); // JSON 문자열을 doc 객체로 역직렬화
   // Test if parsing succeeds.
   if (error) {
     Serial.print(F("deserializeJson() failed: "));
@@ -170,6 +170,8 @@ void loop() {
   // not used in this example
 }
 ```
+
+* ArduinoJson 라이브러리를 사용하여 JSON 객체를 구성하고, 이를 직렬화하여 시리얼모니터에 출력한다. 
 
 ### 결과 확인
 ![스크린샷 2024-06-19 131945](https://github.com/sookite22/SmartDivice_24/assets/162407612/129b927c-ca65-41fa-9cd0-c72af0242eff)
@@ -378,6 +380,8 @@ bool update_access_token() {
   return retVal;
 }
 ```
+
+* Access token을 요청하는 코드를 Json Library를 활용하도록 수정한 코드이다. 
 
 ### 결과 확인
 ![KakaoTalk_20240619_140601944](https://github.com/sookite22/SmartDivice_24/assets/162407612/661153ee-10f2-42fb-b3b7-4a324041c551)
