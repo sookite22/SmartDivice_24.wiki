@@ -8,17 +8,24 @@
 
 
 # 실습
-## Node-RED 설치
-프롬포트 창에 다음과 같이 입력하여 Node-RED를 설치한다. 
-그러기 위해서는 먼저 Node.js를 다운 받아야 한다. 
+## Node-RED 설치 
+1. Node-RED를 설치하기 위해서는 먼저 https://nodejs.org/en 에서 __Node.js__ 를 다운 받고 설치해야 한다. 
+
+![스크린샷 2024-06-24 161159](https://github.com/sookite22/SmartDivice_24/assets/162407612/e2aabb62-0696-4cc5-876a-b7b8708c6ef4)
+
+2. 다음과 같이 프롬포트 창에 다음과 같이 입력하여 Node-RED를 설치한다.
+
+```bash
+node -v // node.js 버전 확인
+
+```
 
 ![스크린샷 2024-06-23 041310](https://github.com/sookite22/SmartDivice_24/assets/162407612/f5517438-86bb-445d-a0eb-2710d42ea0b8)
 ![스크린샷 2024-06-23 041342](https://github.com/sookite22/SmartDivice_24/assets/162407612/c8dd2758-862e-48c7-950d-2cbc20358da8)
 
 * "Started flows"가 나타나면 성공이다. 
 
-브라우저 주소창에 "http://localhost:1880"를 입력한다. Node-RED는 1880 포트를 사용한다. 
-
+3. 브라우저 주소창에 "http://localhost:1880"를 입력한다. Node-RED는 1880 포트를 사용한다. 
 그러면 다음과 같이 Node-RED 환경이 나타난다. 
 
 ![스크린샷 2024-06-23 042004](https://github.com/sookite22/SmartDivice_24/assets/162407612/4ec8fd64-b2e7-4f0a-b599-a48f2604a3a8)
