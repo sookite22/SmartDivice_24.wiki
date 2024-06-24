@@ -30,3 +30,18 @@ node-red // node-red 실행
 그러면 다음과 같이 Node-RED 환경이 나타난다. 
 
 ![스크린샷 2024-06-23 042004](https://github.com/sookite22/SmartDivice_24/assets/162407612/4ec8fd64-b2e7-4f0a-b599-a48f2604a3a8)
+
+### 노드 실행 환경에서 대쉬보드 설치
+노드 실행 환경에서도 대쉬보드를 따로 설치할 수 있다. 
+
+* __팔렛트 관리 > 설치 가능한 노드 > "dashboard" 검색_
+
+![스크린샷 2024-06-24 162248](https://github.com/sookite22/SmartDivice_24/assets/162407612/f63cbd8b-693c-4d89-83fe-a00764a87118)
+![스크린샷 2024-06-24 162427](https://github.com/sookite22/SmartDivice_24/assets/162407612/50c95b79-34d3-4c6f-8129-776e2d7a35de)
+![스크린샷 2024-06-24 162521](https://github.com/sookite22/SmartDivice_24/assets/162407612/767ba2e7-52d3-40b2-bc92-6f718993ebdc)
+
+
+
+
+# 후기
+ 
