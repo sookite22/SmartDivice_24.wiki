@@ -108,5 +108,5 @@ node-red // node-red 실행
 ![스크린샷 2024-06-24 162427](https://github.com/sookite22/SmartDivice_24/assets/162407612/50c95b79-34d3-4c6f-8129-776e2d7a35de)
 ![스크린샷 2024-06-24 162521](https://github.com/sookite22/SmartDivice_24/assets/162407612/767ba2e7-52d3-40b2-bc92-6f718993ebdc)
 
-# 후기
+# 3. 후기
  node.js를 코딩에 활용해 본 적은 있지만 Node-RED를 통해 흐름 기반 프로그래밍을 실행하는 것은 흥미롭고 더 이해하기 쉬웠다. 직접 코드를 짜는 것도 좋지만, 이런 흐름 기반 프로그래밍 도구도 목적에 따라 잘 활용할 줄 알아야 한다고 생각한다.
