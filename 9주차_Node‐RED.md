@@ -103,7 +103,7 @@ node-red // node-red 실행
 ### 노드 실행 환경에서 대시보드 설치
 노드 실행 환경에서도 대시보드를 따로 설치할 수 있다. 
 
-* __팔렛트 관리 > 설치 가능한 노드 > "dashboard" 검색_
+* _팔렛트 관리 > 설치 가능한 노드 > "dashboard" 검색_
 
 ![스크린샷 2024-06-24 162248](https://github.com/sookite22/SmartDivice_24/assets/162407612/f63cbd8b-693c-4d89-83fe-a00764a87118)
 ![스크린샷 2024-06-24 162427](https://github.com/sookite22/SmartDivice_24/assets/162407612/50c95b79-34d3-4c6f-8129-776e2d7a35de)
